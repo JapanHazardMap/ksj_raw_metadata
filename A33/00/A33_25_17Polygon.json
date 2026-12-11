@@ -1,0 +1,591 @@
+{
+  "identity": {
+    "sha512": "5505ffa30201ac576b49bede226d5186c3c262aa4cf98b77fd044dea8823afd270c3592f691646821202d0cae664b69170b5d5890035dc557111b78af948328a",
+    "jsSafeName": "A33_25_17Polygon.geojson",
+    "originalGisFileName": "A33-25_17Polygon.geojson"
+  },
+  "originalGisFileName": "A33-25_17Polygon.geojson",
+  "zip": {
+    "zipName": "A33-25_00_GEOJSON.zip",
+    "zipBaseName": "A33-25_00_GEOJSON",
+    "zipInformation": {
+      "generatedAtJST": "2026-12-11_17:23:19",
+      "path": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\src\\ksj\\originalZips\\A33-25_00_GEOJSON.zip",
+      "baseName": "A33-25_00_GEOJSON",
+      "jsSafeName": "A33_25_00_GEOJSON",
+      "crc32": 2139608663,
+      "entryIdentity": "sha512",
+      "entriesSummary": {
+        "totalFiles": 142,
+        "largestEntry": {
+          "name": "A33-25_34Polygon.geojson",
+          "mb": 129.85910511016846,
+          "sizeBytes": 136167141
+        },
+        "over100MB": true,
+        "over500MB": false,
+        "over1GB": false,
+        "largeEntries": [
+          {
+            "name": "A33-25_34Polygon.geojson",
+            "mb": 129.85910511016846
+          },
+          {
+            "name": "A33-25_46Polygon.geojson",
+            "mb": 106.01088237762451
+          }
+        ],
+        "encoding": {
+          "result": "complexed",
+          "type": [
+            "UTF-8",
+            "SHIFT_JIS"
+          ]
+        },
+        "zipHash_full": "2b073f75f1ba0aa948b6660f3636179dc034e90c58f243264fbb3e8c246827c439706ee1ca13321b3b54f6052ca9a6edab1e35fce5237581faafc5ab806f8b2e",
+        "zipHash_slice": "a92b834837d8b1f37cc349b1278fa95d141834aacdac575624709ff8a4fbff1748f0309c7fe720c74555ad9f76932221a44d2dcbc141a784b36b18411bc6bb15"
+      },
+      "original": "A33-25_00_GEOJSON",
+      "identifier": "A33",
+      "year": 2025,
+      "regionCode": "00",
+      "regionName": null,
+      "suffix": null,
+      "fileType": "GEOJSON",
+      "category": "standard"
+    }
+  },
+  "source": {
+    "fileName": "A33_25_17Polygon.geojson",
+    "sha512": "5505ffa30201ac576b49bede226d5186c3c262aa4cf98b77fd044dea8823afd270c3592f691646821202d0cae664b69170b5d5890035dc557111b78af948328a",
+    "normalizedPath": "A33-25_17_GEOJSON/A33-25_17Polygon.geojson",
+    "parseResults": {
+      "type": "expanded",
+      "identifier": "A33",
+      "year": 2025,
+      "isMetadata": false
+    }
+  },
+  "generatedAt": "2026-12-11_17:26:12",
+  "examiner": {
+    "generatedAtJST": "2026-12-11_17:26:28",
+    "file": "geojson\\A33_25_17Polygon.geojson",
+    "sha512": "5505ffa30201ac576b49bede226d5186c3c262aa4cf98b77fd044dea8823afd270c3592f691646821202d0cae664b69170b5d5890035dc557111b78af948328a",
+    "ext": ".geojson",
+    "sizeBytes": 18013256,
+    "over100Mb": false,
+    "crc32": 2138186324,
+    "sha256": "469223d71f3ae260c12931886ddb4bd8740572839a1c97e05c4335849df9e5a7",
+    "encoding": "UTF-8",
+    "contentErrors": [],
+    "geometricErrors": []
+  },
+  "validator": {
+    "base": "A33_25_17Polygon",
+    "sourceSha512": "5505ffa30201ac576b49bede226d5186c3c262aa4cf98b77fd044dea8823afd270c3592f691646821202d0cae664b69170b5d5890035dc557111b78af948328a",
+    "generatedAtJST": "2026-12-11_20:18:04",
+    "resultFilename": "A33_25_17Polygon_validation.json",
+    "filenameChecks": {
+      "original": "A33_25_17Polygon.geojson",
+      "safe": "A33_25_17Polygon",
+      "mojibakeDetected": true,
+      "mojibakeReason": "Filename contained mojibake; repaired via mojibakeAvoider"
+    },
+    "products": {
+      "full": {
+        "geojson": null,
+        "topojson": null,
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      },
+      "attrSlimmed": {
+        "geojson": null,
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      },
+      "geoSlimmed": {
+        "geojson": null,
+        "topojson": {
+          "slim": null
+        },
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      }
+    },
+    "counts": {
+      "generatedFiles": 0,
+      "validatedFiles": 0,
+      "skippedFiles": []
+    },
+    "geojson": {
+      "format": "geojson",
+      "base": "A33_25_17Polygon",
+      "full": {
+        "sizeMB": "17.18",
+        "path": "E:/MyWorkspaces/pnpmManagedWS/TopoProject/Workspace/build/artifacts/ksj/temporary/valSrcDat/A33_25_17Polygon.geojson"
+      },
+      "attrSlimmed": null,
+      "geoSlimmed": null
+    },
+    "topojson": null,
+    "pmtiles": {
+      "format": "pmtiles",
+      "base": "A33_25_17Polygon",
+      "full": null,
+      "attrSlimmed": null,
+      "geoSlimmed": null
+    },
+    "gpkg": {
+      "format": "gpkg",
+      "base": "A33_25_17Polygon",
+      "full": null,
+      "geoSlimmed": null
+    },
+    "parquet": {
+      "format": "parquet",
+      "base": "A33_25_17Polygon",
+      "full": null,
+      "geoSlimmed": null
+    },
+    "warnings": [],
+    "zipInfoEntry": {
+      "originalGisFileName": "A33-25_17Polygon.geojson",
+      "sha512": "5505ffa30201ac576b49bede226d5186c3c262aa4cf98b77fd044dea8823afd270c3592f691646821202d0cae664b69170b5d5890035dc557111b78af948328a",
+      "sha512_full": "5505ffa30201ac576b49bede226d5186c3c262aa4cf98b77fd044dea8823afd270c3592f691646821202d0cae664b69170b5d5890035dc557111b78af948328a",
+      "entrySizeBytes": 18013256,
+      "mb": 17.17877960205078,
+      "over100": false,
+      "files": [
+        {
+          "normalizedPath": "A33-25_17_GEOJSON/A33-25_17Polygon.geojson",
+          "fileName": "A33-25_17Polygon.geojson",
+          "baseName": "A33-25_17Polygon",
+          "ext": ".geojson",
+          "jsSafeBaseName": "A33_25_17Polygon",
+          "jsSafeName": "A33_25_17Polygon_geojson",
+          "sha512_slice": "a831e29dba2cb746121a00b3317d74081fc544da83dbd8b71f0b6ac2b701ceef04457e4d6434f453bb563db3820ade10365e218ea240502c73dc94f2295d94d3",
+          "encoding": "UTF-8",
+          "parseResults": {
+            "type": "expanded",
+            "identifier": "A33",
+            "year": 2025,
+            "isMetadata": false
+          }
+        }
+      ]
+    }
+  },
+  "products": [
+    {
+      "fileName": "A33_25_17Polygon_17201.pmtiles",
+      "generatedAt": "2026-12-11T09:16:15.000Z",
+      "sha512": "5301b523607af5f25a21c6c0f557cee81f207565f4109166147a9963de3b4587c3f166f4edc33869f3590d87127469d076806c10c6cdf1b94cc1d770f2981aab",
+      "fileSize": 1111570
+    },
+    {
+      "fileName": "A33_25_17Polygon_17202.pmtiles",
+      "generatedAt": "2026-12-11T09:16:19.000Z",
+      "sha512": "2e6964c1a76b387ad284c27e09ad9a86c655247700c1ff69146965fd8fd5a81dff3fa2a1b50f91f82b6114e7d3db0a0c4ba7c5181e27e217069bf55df1844b05",
+      "fileSize": 772740
+    },
+    {
+      "fileName": "A33_25_17Polygon_17203.pmtiles",
+      "generatedAt": "2026-12-11T09:16:25.000Z",
+      "sha512": "598fc9f70c47c82579c0ebb6349176b71ddb88707affd9897b02b8572067b996ea4ee209341ed8d5847e42a85b71774f692575a89d915b59bac47d029de56e02",
+      "fileSize": 373504
+    },
+    {
+      "fileName": "A33_25_17Polygon_17204.pmtiles",
+      "generatedAt": "2026-12-11T09:16:13.000Z",
+      "sha512": "00dd998afb9867de2596f26eeba75e9fb20d9a9e69207efaf546d06f524d97bf09b068850875c567ae9329923af292544f9b5d5e3fdbb19beff51ab8e43a96d7",
+      "fileSize": 1604081
+    },
+    {
+      "fileName": "A33_25_17Polygon_17205.pmtiles",
+      "generatedAt": "2026-12-11T09:16:20.000Z",
+      "sha512": "68c4c4d75e17c45f0cd798335b6468f5b966250ced900bdfdf0756de1b87a0b36912dca2e4904956cab310773226a2368e413f4cf99a03e0e514c62fb80fc462",
+      "fileSize": 445430
+    },
+    {
+      "fileName": "A33_25_17Polygon_17206.pmtiles",
+      "generatedAt": "2026-12-11T09:16:21.000Z",
+      "sha512": "d4ae70e894e32ada7f20ad1fd0c6c39452fcaf314a826b1489f3dd113e446f837930d2be0b6854ae5025278d3bc0f84cf22d07adbdd2b96914260859ed67622a",
+      "fileSize": 438219
+    },
+    {
+      "fileName": "A33_25_17Polygon_17207.pmtiles",
+      "generatedAt": "2026-12-11T09:16:27.000Z",
+      "sha512": "afe1065d7c511723ba7277b93dea9e9472c858728f3573f4cc26a34500d2633faef8c6b4d01754e008e75f505e3477e7b35c7efbd960ee8af746da3b3293986d",
+      "fileSize": 140881
+    },
+    {
+      "fileName": "A33_25_17Polygon_17209.pmtiles",
+      "generatedAt": "2026-12-11T09:16:28.000Z",
+      "sha512": "dc62a609026a64534e8bc74b2cd9238e6875d2c1e21928cbf6d3c2bcbe3a748a16332e69314743a97c861e005719baeba624561895cf81d706d37c2c50282b25",
+      "fileSize": 77385
+    },
+    {
+      "fileName": "A33_25_17Polygon_17210.pmtiles",
+      "generatedAt": "2026-12-11T09:16:22.000Z",
+      "sha512": "413b279fb83b5558d20944a99690e2d5bac8870f83f6fbd4fd64c301cc479cb42f5ce0775384556180587c4c3013cc4a7dd9a29663d06e1acf1f7e48d18ab899",
+      "fileSize": 451576
+    },
+    {
+      "fileName": "A33_25_17Polygon_17211.pmtiles",
+      "generatedAt": "2026-12-11T09:16:27.000Z",
+      "sha512": "84ec1b50577783e0e4682a4bdaa3760e2c555c8586f610e080e3c0dfb78de58e8857eba261339fb7af4344d8350d676625694078e592ae7bd212a2437acdba4c",
+      "fileSize": 151163
+    },
+    {
+      "fileName": "A33_25_17Polygon_17361.pmtiles",
+      "generatedAt": "2026-12-11T09:16:24.000Z",
+      "sha512": "759c3ff6fdc824fdcbd0daf3719962be3f992c95c3e41d3b01b159e588d04264a6a3f84d19b54881d8db7260e1f87f75a46fd941da0d7bc44de540a048e4b599",
+      "fileSize": 343331
+    },
+    {
+      "fileName": "A33_25_17Polygon_17365.pmtiles",
+      "generatedAt": "2026-12-11T09:16:28.000Z",
+      "sha512": "ab70ff28df2cc03f66f5659f1ecc5760442c4198552fd26b4e5b403729929f7bc4b824b36c191706a36a42d699d758b802caa9ed91f2f0512f1f2b4206c2108f",
+      "fileSize": 28651
+    },
+    {
+      "fileName": "A33_25_17Polygon_17384.pmtiles",
+      "generatedAt": "2026-12-11T09:16:23.000Z",
+      "sha512": "a899d51daf9d3af03a01c4c18b2bcdda385c1220d3d7d4c7f399a4157e1550b9f9d396ead5c4cbb0ce76842204092e6adf67152cb21a342c9ae77eb2dae159b7",
+      "fileSize": 403978
+    },
+    {
+      "fileName": "A33_25_17Polygon_17386.pmtiles",
+      "generatedAt": "2026-12-11T09:16:26.000Z",
+      "sha512": "857164e968fb3ad6de100025c5823f01a3ed3aa2a237c2dd3f19636fb620850618ead885ee13fcea6130400330b5ab1a6b0d25530ae19be9cc596391b2e5b2c3",
+      "fileSize": 206099
+    },
+    {
+      "fileName": "A33_25_17Polygon_17407.pmtiles",
+      "generatedAt": "2026-12-11T09:16:26.000Z",
+      "sha512": "30375b226eba51d3ea6876f63daaf611f8715dcc34e0d5b1722174ceccebb629fef3ec2f1adb3b82cb8e8f269567b1f3d0e3c5d4a251295a4dffa1289593ab17",
+      "fileSize": 272538
+    },
+    {
+      "fileName": "A33_25_17Polygon_17461.pmtiles",
+      "generatedAt": "2026-12-11T09:16:24.000Z",
+      "sha512": "36475025d760ab8cafc1c83e6e1a4fe0a1fd5d8d211be4b9029875b48381b0e461e65b492350624855c4bbb411949050fd05fc545374535caaac6f284e98ae05",
+      "fileSize": 321788
+    },
+    {
+      "fileName": "A33_25_17Polygon_17463.pmtiles",
+      "generatedAt": "2026-12-11T09:16:17.000Z",
+      "sha512": "dbefaa7c4a4e0bcb77c282cc967c225be53fed80b68af2f1141912b5c4097f9aa9bcf7ab623d7e22c4a5e31b369d803123a74de023f938c8b94fd8e8c9939c2a",
+      "fileSize": 821863
+    },
+    {
+      "fileName": "A33_25_17Polygon_17201.gpkg.7z",
+      "generatedAt": "2026-12-11T11:24:30.960Z",
+      "sha512": "e42243ec69a39ce2d6cfeeda482fd764a61ea83d2eeaf8422fd347b82bc9a60f4a73e645cee3417f809d45383b75f9c1d449ff919b5ed19518d105efd3fe0bff",
+      "fileSize": 665036
+    },
+    {
+      "fileName": "A33_25_17Polygon_17202.gpkg.7z",
+      "generatedAt": "2026-12-11T11:25:47.656Z",
+      "sha512": "e102247c00d8e5f8da8001b9a930cd0ea2f41318c69f4b348815a6723730306e4cd59e2eeea956b45c9965768d45bc7b86d259cca5a64ab6625f8ffbe8f2231b",
+      "fileSize": 543901
+    },
+    {
+      "fileName": "A33_25_17Polygon_17203.gpkg.7z",
+      "generatedAt": "2026-12-11T11:29:31.823Z",
+      "sha512": "0fe870ceca8f29907b71b07b19702b9c83f7eb4681975ef656830d0e69b291867797c0f77987cb90e4131bc32fff51ff027a2aa0423042e89601e0a6a1482041",
+      "fileSize": 242310
+    },
+    {
+      "fileName": "A33_25_17Polygon_17204.gpkg.7z",
+      "generatedAt": "2026-12-11T11:21:55.054Z",
+      "sha512": "346c33c11bee166a17a26dd0e42ba9735cf2f38639e90bae4c0b1d2a66fba52981b15d793ef82f7896bbf18fb1677843dd3ad58f0b74a5743ff92889aeec9535",
+      "fileSize": 1289512
+    },
+    {
+      "fileName": "A33_25_17Polygon_17205.gpkg.7z",
+      "generatedAt": "2026-12-11T11:27:28.725Z",
+      "sha512": "5a16dcac7bfe0f1a547eb7ffc3adf3ede4e1d4ba1e1e407bc2b134837b56882e5d2f805738b43e824115d4ffb888cff999eba412afac6be25cfa5823042be070",
+      "fileSize": 380866
+    },
+    {
+      "fileName": "A33_25_17Polygon_17206.gpkg.7z",
+      "generatedAt": "2026-12-11T11:28:50.691Z",
+      "sha512": "7ae0f5c63e5a0ebd7f5db2f4e2ab063c0d3282bdfa9deb919ec1544969a1536127305f560f12323e95b6898b5e864815fe8329f882639c20f05761a48604c2e5",
+      "fileSize": 262025
+    },
+    {
+      "fileName": "A33_25_17Polygon_17207.gpkg.7z",
+      "generatedAt": "2026-12-11T11:32:10.074Z",
+      "sha512": "c70b8b525b81dc37136e9d08b16f5387ec0404858c20c05625b8ae5ce262f6394468f817f38a173a14dbf26d087d3668d7407d98a6443a47e08a96fe47aa821f",
+      "fileSize": 114399
+    },
+    {
+      "fileName": "A33_25_17Polygon_17209.gpkg.7z",
+      "generatedAt": "2026-12-11T11:34:14.634Z",
+      "sha512": "6dfd6f5482e17bd5ad0fd08e6a71a91f89358114da8331d6a3e1bb76fb5be9eab6705e1f6792844b74bdadc0e4ac041123dd89d1f202ccc831ba5cee291eb614",
+      "fileSize": 43670
+    },
+    {
+      "fileName": "A33_25_17Polygon_17210.gpkg.7z",
+      "generatedAt": "2026-12-11T11:28:41.395Z",
+      "sha512": "e4e4cac1494bd717db6b9fb015f392ad51fe35110faf9ff011fcc5cf7ecf6e41aaa6825901342546b0136949721aad910c341dabbb69c74dd3c54b337ca4fb7b",
+      "fileSize": 299596
+    },
+    {
+      "fileName": "A33_25_17Polygon_17211.gpkg.7z",
+      "generatedAt": "2026-12-11T11:32:00.089Z",
+      "sha512": "e2d28c8c7e8546991ac6795308c1bcd494ff64bbd7e7adbbf4a164f171e28415721719840feabde0253df9819d3b7434bdfa2a5b7435560c799afe9f7cdbb2a5",
+      "fileSize": 112718
+    },
+    {
+      "fileName": "A33_25_17Polygon_17361.gpkg.7z",
+      "generatedAt": "2026-12-11T11:29:16.650Z",
+      "sha512": "a4c11d2ac8deb47280257d7918f83ed94c2d8a7f594d06b210255b61af5cd8bbb150d2c53bdd85eb762c0df620d54c3e1a92b93f3cf0cf4c5a3ce80b350f13f4",
+      "fileSize": 225976
+    },
+    {
+      "fileName": "A33_25_17Polygon_17365.gpkg.7z",
+      "generatedAt": "2026-12-11T11:36:00.094Z",
+      "sha512": "4c6f188d9b53eb066cf5b3baaa35f2aa04f3eafc3d33ecd0f444b764b155251a381dc3e3911c5e2870eb3bb1ff01f07a8b81d0a0f8233cc58915c8f718e9e1b6",
+      "fileSize": 12434
+    },
+    {
+      "fileName": "A33_25_17Polygon_17384.gpkg.7z",
+      "generatedAt": "2026-12-11T11:28:50.769Z",
+      "sha512": "7a98f086171cd90ae96fdcd5b1f9d2ba54373b40f6a22cdac9397d1a31ce5e70d8934f45a22cfb67983053ba1d1b895ddc72f22f7a33223a6c941921b4ffaf83",
+      "fileSize": 252787
+    },
+    {
+      "fileName": "A33_25_17Polygon_17386.gpkg.7z",
+      "generatedAt": "2026-12-11T11:31:00.779Z",
+      "sha512": "433334dba418048d093bed1a2f891ec53fd027e11200b283be4cae2f0d6c3efff8dd658d2716242a23f7248212ee4c343c9182e7ba862b5e1e9e8f72fc026596",
+      "fileSize": 137773
+    },
+    {
+      "fileName": "A33_25_17Polygon_17407.gpkg.7z",
+      "generatedAt": "2026-12-11T11:29:31.276Z",
+      "sha512": "63fa01588b213f7b4771da2c98980c18cf4e2ddcf5fd2fdb22275c150d766dafba67dd694bb765ead2c57acc943124296c90ecbfcbba8b04c896fc637ceedd8b",
+      "fileSize": 211575
+    },
+    {
+      "fileName": "A33_25_17Polygon_17461.gpkg.7z",
+      "generatedAt": "2026-12-11T11:28:58.751Z",
+      "sha512": "a4287ef86937f38120e0d1133a752e441458a567f4baf825f2d40778202920ad7d1119dec69756a2d0d477db032acc804b588899a52a48841f0435ceb78d84bc",
+      "fileSize": 237470
+    },
+    {
+      "fileName": "A33_25_17Polygon_17463.gpkg.7z",
+      "generatedAt": "2026-12-11T11:24:37.183Z",
+      "sha512": "eaead6d0f90256cbb946e0c0247df7c7560444d522c014ad08b25ab36ea30159768ce9cdbef922e74276aa37ae27818d1abaa90e40bdb755982e73ca3ce25172",
+      "fileSize": 644395
+    },
+    {
+      "fileName": "A33_25_17Polygon_17201.parquet.7z",
+      "generatedAt": "2026-12-11T11:29:28.268Z",
+      "sha512": "832fc5a0e5ea856494bf8173165e8575a8d6507b2a2db8b643e5240037c12ee72c84a1fcc50b65b280b5486957474dbf6f14037d29cfb2d11b70dc058afca8c4",
+      "fileSize": 706303
+    },
+    {
+      "fileName": "A33_25_17Polygon_17202.parquet.7z",
+      "generatedAt": "2026-12-11T11:30:23.467Z",
+      "sha512": "bc2b2973e73411508a6830cae99c0615d8d257c7765efe0a98dd7072980a7e9032924621f69584909be6ab9fea427e562ef80c780c5ceadc62f3a852e0cb6307",
+      "fileSize": 582890
+    },
+    {
+      "fileName": "A33_25_17Polygon_17203.parquet.7z",
+      "generatedAt": "2026-12-11T11:33:09.401Z",
+      "sha512": "64acfaafe3fc50fe87315ff364bf1ba7c80b78c46af2a6aac84a5d2c839d74f91af909af515260e1d3add7d10827c14bc585afd33c85bbdab36a068ddbc64a36",
+      "fileSize": 264177
+    },
+    {
+      "fileName": "A33_25_17Polygon_17204.parquet.7z",
+      "generatedAt": "2026-12-11T11:26:28.569Z",
+      "sha512": "bf2080ddca663e064f6df16341c52e0c33df1231dbcd64dc2effccc42fc69cf7d2dcc478126ff2138d65b756d7d1ce1acf0526167fee1a0c985ec66061c67d9f",
+      "fileSize": 1373189
+    },
+    {
+      "fileName": "A33_25_17Polygon_17205.parquet.7z",
+      "generatedAt": "2026-12-11T11:31:44.723Z",
+      "sha512": "0f0df45697748f4c3fadf07552b9e45c0909750b02fcd83f480b79c933a863ac6a3639dd8b8649f620a9e1de3011678c58511dde5e530db1b8b2f4af3e073afa",
+      "fileSize": 410117
+    },
+    {
+      "fileName": "A33_25_17Polygon_17206.parquet.7z",
+      "generatedAt": "2026-12-11T11:32:53.977Z",
+      "sha512": "ffe9874435dc4a76d16fcf1232c70299fc698e7dfb2861687dce69b060b828bf75d89856453840d78546e19450f6028bcd0a3f98d4614ea6ca46c0f87335735b",
+      "fileSize": 282277
+    },
+    {
+      "fileName": "A33_25_17Polygon_17207.parquet.7z",
+      "generatedAt": "2026-12-11T11:35:06.820Z",
+      "sha512": "8a47465bdc53c3724337422b1672c4749135939c3e7908dfc0a9aec08b4b9446ae7039abdebbfcd406ee3679fd86c79af41a86e9dac1b348d28498fee55ca13a",
+      "fileSize": 129997
+    },
+    {
+      "fileName": "A33_25_17Polygon_17209.parquet.7z",
+      "generatedAt": "2026-12-11T11:36:52.589Z",
+      "sha512": "6e35ddbcddf595183e2953ae8d64749f521bcb9315b93649788307275ce9cadd29ff479d485fae151f3d36d9d8ff113883a85fdaede0bc8e05707baf160d60f2",
+      "fileSize": 49671
+    },
+    {
+      "fileName": "A33_25_17Polygon_17210.parquet.7z",
+      "generatedAt": "2026-12-11T11:32:22.558Z",
+      "sha512": "cd7d4388c07cfe45b26bde29e6bb9ab5e5870cd1b3a480e7b262c04b717d2fa2b1f5ac7f87f6d05f2db460c7ed55dd68ee2dc1d4f35b42f9c66d9676631db5cf",
+      "fileSize": 332345
+    },
+    {
+      "fileName": "A33_25_17Polygon_17211.parquet.7z",
+      "generatedAt": "2026-12-11T11:35:15.948Z",
+      "sha512": "ae918138a956708da886ab9fcc14c553c0557938139896e1cf6ee6231ad671c7fc8a6b14be495ee423c2242311401fa9d869c5ec975808c16509aa7c121d740b",
+      "fileSize": 123892
+    },
+    {
+      "fileName": "A33_25_17Polygon_17361.parquet.7z",
+      "generatedAt": "2026-12-11T11:33:24.110Z",
+      "sha512": "30585a6bffd45d6d036ad2c21f3fa590d38dac19c71c1a6972ba735e0c5c0e2c923167b4e50bc69473502f4217538c4cd9b0321bdcbcec16b7f821174f5e14b6",
+      "fileSize": 244940
+    },
+    {
+      "fileName": "A33_25_17Polygon_17365.parquet.7z",
+      "generatedAt": "2026-12-11T11:37:38.993Z",
+      "sha512": "4e39b8b075de77e6b1c962698780c11ab904ba0d8072b6908669ef22f288bfb9f55ab3a97300df551dce6fef39366dd4f81603018097b5a19aac4ca9b439e8df",
+      "fileSize": 17764
+    },
+    {
+      "fileName": "A33_25_17Polygon_17384.parquet.7z",
+      "generatedAt": "2026-12-11T11:33:00.817Z",
+      "sha512": "59aad423d3b34a7520761e18c709f7f114e8c56b285203a095115703d2af5d0820232498a5c0f8452cb4a8f84aae31b72b374dab89daf9076afbb91dc69eb7da",
+      "fileSize": 268658
+    },
+    {
+      "fileName": "A33_25_17Polygon_17386.parquet.7z",
+      "generatedAt": "2026-12-11T11:34:41.321Z",
+      "sha512": "6a4485b94d0d14fca855152fe9d01065a6f3aee698f563d67c302cdeea84ca20fc74f668c5957dc69e0666babd73171f66a7517eb6c5575f723a91237cf59584",
+      "fileSize": 154256
+    },
+    {
+      "fileName": "A33_25_17Polygon_17407.parquet.7z",
+      "generatedAt": "2026-12-11T11:33:32.432Z",
+      "sha512": "e0e96b81d82ffd6ceabd0921cb7aff283fad32bd14ea490f42a2243e36589f7974095e632a5c84cb6f0b42e8959ff9d19f1c8c06375169a477a6adf3bd96bcd7",
+      "fileSize": 232967
+    },
+    {
+      "fileName": "A33_25_17Polygon_17461.parquet.7z",
+      "generatedAt": "2026-12-11T11:33:19.703Z",
+      "sha512": "19fcf7699659df4bced0e88604c7cf41d231c7610a35ca5266a2f06d445132c19434aa5378c50450314b0083076799ef799365dbd2e36445abe016963ae72ee6",
+      "fileSize": 251157
+    },
+    {
+      "fileName": "A33_25_17Polygon_17463.parquet.7z",
+      "generatedAt": "2026-12-11T11:29:39.389Z",
+      "sha512": "6f59bc282fd4b01b74893495a83aa2e77ed1da213aa0e3a5a7b3e56e83cb1938d38e7802c31b0b7ee94f2bdc120f9bc473ecb6ef58f85df44d35e8de23d6a02d",
+      "fileSize": 677706
+    },
+    {
+      "fileName": "A33_25_17Polygon_17201.topojson.7z",
+      "generatedAt": "2026-12-11T11:24:35.049Z",
+      "sha512": "12f4783479f010de0274e1a9173b0d5591fdbe34270736ead151fd5da07e45fc82e08f9fc5fdc01bda9e1863ee38ed2f2c5be86a2afac4f7c6a8c720d939fb10",
+      "fileSize": 186461
+    },
+    {
+      "fileName": "A33_25_17Polygon_17202.topojson.7z",
+      "generatedAt": "2026-12-11T11:26:05.994Z",
+      "sha512": "d0e9e4ed6f2c447c8f17718459ac025fedfef48689f45dd555fa1b1ad3f62ae80f162f38bd45e10f7303146026fed0d333ca7dbd1fcdee69cd2fd9cbf14adcf2",
+      "fileSize": 136769
+    },
+    {
+      "fileName": "A33_25_17Polygon_17203.topojson.7z",
+      "generatedAt": "2026-12-11T11:30:24.701Z",
+      "sha512": "6c192ad8455e111404dc66a955c1e639193680f7afbe9db0021c9f2c741e664c65b4b2a0321e89aa461f5bd68179b750879a7dc813905df66aac6c0840dc90e9",
+      "fileSize": 63290
+    },
+    {
+      "fileName": "A33_25_17Polygon_17204.topojson.7z",
+      "generatedAt": "2026-12-11T11:22:22.183Z",
+      "sha512": "8a889471ea8afb2d2f678c20b9b1dd5cd319f37780c5fce66653b57af8690ffdd2291df0e79fac891392d3967a40fe361389cd00849f4bf1d01ee905d3226214",
+      "fileSize": 307243
+    },
+    {
+      "fileName": "A33_25_17Polygon_17205.topojson.7z",
+      "generatedAt": "2026-12-11T11:27:57.561Z",
+      "sha512": "21eafaee448c30c1a8fc6b03baba936cf30703e2b5ebda8fa7c33b38cfc26a5cd0dcba0c329d2e603206970d671dcca88c5c408ec73a331a8b121c93fb0e48b2",
+      "fileSize": 91629
+    },
+    {
+      "fileName": "A33_25_17Polygon_17206.topojson.7z",
+      "generatedAt": "2026-12-11T11:29:11.205Z",
+      "sha512": "1c1da9d452f0fcfef06d0d5fdbaa9cff2c1014d3c63f6427570e8b791c9162a7bd5ae12b996453065d38841cc11b151c0ec41014e00e79718ab38e4476b6cb4e",
+      "fileSize": 69167
+    },
+    {
+      "fileName": "A33_25_17Polygon_17207.topojson.7z",
+      "generatedAt": "2026-12-11T11:33:47.040Z",
+      "sha512": "3a581275b7ec4a450f411234c74939f7053375630090536d017dccbabe7ccc8c58ba952058b74ddd5b88554186b93e5d7a335cebcadbc6663a574655d597d5ed",
+      "fileSize": 25263
+    },
+    {
+      "fileName": "A33_25_17Polygon_17209.topojson.7z",
+      "generatedAt": "2026-12-11T11:35:26.206Z",
+      "sha512": "ec421c057a8e314e90ee0e8b45eeaf163c20814516d75c26a04dfff022a3a8039dd4f09eb3847b4a189e5636087a5ccd313fa96470edb688cfe314ca5be8c286",
+      "fileSize": 12103
+    },
+    {
+      "fileName": "A33_25_17Polygon_17210.topojson.7z",
+      "generatedAt": "2026-12-11T11:29:38.138Z",
+      "sha512": "7a1401993e642db19772f3400c672afdecdc630e93d3e6badec4633a4136061cabf394d98788bb04bc83be66fecda02371f848bac4b2c2079bed6a117a411da7",
+      "fileSize": 75766
+    },
+    {
+      "fileName": "A33_25_17Polygon_17211.topojson.7z",
+      "generatedAt": "2026-12-11T11:32:56.220Z",
+      "sha512": "5d56dd210b8d883be75f24a6ae343f2d3db47d21cf0b68218de3fa7f3d91cbd01a8d54c0ee00a7ef9f66c96a11c6932b7f89a340aab630fe09a95c85cb9f7a4c",
+      "fileSize": 29320
+    },
+    {
+      "fileName": "A33_25_17Polygon_17361.topojson.7z",
+      "generatedAt": "2026-12-11T11:30:01.614Z",
+      "sha512": "00562abd2cffc6285a83afba9a1729af3b703ce89c19bbed4129f80cb7b2db3bb5a856de48df118c5ee3a4cbf4828d5d8d439c5fe58b6de4f2ec35c3b8f30e90",
+      "fileSize": 57344
+    },
+    {
+      "fileName": "A33_25_17Polygon_17365.topojson.7z",
+      "generatedAt": "2026-12-11T11:38:06.069Z",
+      "sha512": "55519c48dd8e3a21fa57e402f4ea3d7494132f7bb489381cd929902530889895eaf2a43d1387efeff13cd6eb598661f117067c4f66eab1af9bea6d546172a42c",
+      "fileSize": 2864
+    },
+    {
+      "fileName": "A33_25_17Polygon_17384.topojson.7z",
+      "generatedAt": "2026-12-11T11:29:33.026Z",
+      "sha512": "20f8d3809fda3c75c68f51f65670606392df8eda1bcbbcf035c8da9ed2bd6544056bedb552519cdc36806a266466268aeaea145e78083ef5c499038acc0b2b13",
+      "fileSize": 63758
+    },
+    {
+      "fileName": "A33_25_17Polygon_17386.topojson.7z",
+      "generatedAt": "2026-12-11T11:32:06.658Z",
+      "sha512": "f89230cfc1abec0bcfce8eae1a7cf7e9ca5f57d86c83b1a71a86f393bf220008b08cc0a1888230467db706ee3cd966c4ec0ef0c39552dbbf9e634371de7ca0ca",
+      "fileSize": 37364
+    },
+    {
+      "fileName": "A33_25_17Polygon_17407.topojson.7z",
+      "generatedAt": "2026-12-11T11:30:54.149Z",
+      "sha512": "9e74c465e462b308adf8af92684b198af7cecedac54cb027c85291f83e2b0c5739d8dc279541118f807f40fcadcc66f4aa5ac8cadfeba563934459dd65b1b0eb",
+      "fileSize": 46103
+    },
+    {
+      "fileName": "A33_25_17Polygon_17461.topojson.7z",
+      "generatedAt": "2026-12-11T11:29:27.018Z",
+      "sha512": "4b7109743eab4df9f2c38740af9ce972167d2fdd6cfe2a99f42c6762f57fb88e881fe38d55f300c00061ec63f4b6744cdc498e4d4e4232c867fa248bd11d0822",
+      "fileSize": 59602
+    },
+    {
+      "fileName": "A33_25_17Polygon_17463.topojson.7z",
+      "generatedAt": "2026-12-11T11:25:01.529Z",
+      "sha512": "11c1dff8ce8b6ce56a42cf4cf922c4b3457b1e1e9bea7c7bd51d629ac130dfa8465b6581bb7407cea15dc202f6777145af0b17354d9907a023fd3485fda92eb9",
+      "fileSize": 166491
+    }
+  ]
+}
