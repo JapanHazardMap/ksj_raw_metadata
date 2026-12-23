@@ -1,0 +1,329 @@
+{
+  "identity": {
+    "sha512": "d98b7ca133755cc43e2bfdc3ba388a03617b6acc46eba9856939c7a9797142871e86820d92a7e660bc2519049d44a8b0e15e9c128bafef537d17c4f33d985c06",
+    "jsSafeName": "A31a_42_25_07_8202010001_10.geojson",
+    "originalGisFileName": "A31a-42-25_07_8202010001_10.geojson"
+  },
+  "originalGisFileName": "A31a-42-25_07_8202010001_10.geojson",
+  "zip": {
+    "zipName": "A31a-25_07_10_GEOJSON.zip",
+    "zipBaseName": "A31a-25_07_10_GEOJSON",
+    "zipInformation": {
+      "generatedAtJST": "2026-12-16_13:46:48",
+      "path": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\src\\ksj\\originalZips\\A31a-25_07_10_GEOJSON.zip",
+      "baseName": "A31a-25_07_10_GEOJSON",
+      "jsSafeName": "A31a_25_07_10_GEOJSON",
+      "crc32": 4214364442,
+      "entryIdentity": "sha512",
+      "entriesSummary": {
+        "totalFiles": 195,
+        "largestEntry": {
+          "name": "A31a-20-25_07_8404020289_10.geojson",
+          "mb": 16.436978340148926,
+          "sizeBytes": 17235421
+        },
+        "over100MB": false,
+        "over500MB": false,
+        "over1GB": false,
+        "largeEntries": [],
+        "encoding": {
+          "result": "complexed",
+          "type": [
+            "UTF-8",
+            "SHIFT_JIS"
+          ]
+        },
+        "zipHash_full": "9a54b979321f74cac60dac7cc8cb3c5f306df6c11e5142077afa12bb9c5b3e9c2561e6fc0c5e374db9d9d3701d24c441b38ae6ff8e58f02e630d4eeb603721df",
+        "zipHash_slice": "407d7a678411c509314316ff363cf642f1086e55da971f966610364e8474d7bb09cdd36eca3cba570c1e13285abdb9bb5e92fa213d64db5ed034b33ff6e6ce30"
+      },
+      "original": "A31a-25_07_10_GEOJSON",
+      "identifier": "A31a",
+      "year": 2025,
+      "regionCode": "07",
+      "regionName": "福島県",
+      "suffix": "10",
+      "riverType": "洪水予報河川・水位周知河川",
+      "fileType": "GEOJSON",
+      "category": "A31a"
+    }
+  },
+  "source": {
+    "fileName": "A31a_42_25_07_8202010001_10.geojson",
+    "sha512": "d98b7ca133755cc43e2bfdc3ba388a03617b6acc46eba9856939c7a9797142871e86820d92a7e660bc2519049d44a8b0e15e9c128bafef537d17c4f33d985c06",
+    "normalizedPath": "42_家屋倒壊等氾濫想定区域_河岸侵食/A31a-42-25_07_8202010001_10.geojson",
+    "parseResults": {
+      "type": "A31a",
+      "identifier": "A31a",
+      "year": 2025,
+      "regionCode": "07",
+      "childIdentifier": "42",
+      "assumed": "河岸浸食",
+      "riverCode": "8202010001",
+      "riverType": "洪水予報河川・水位周知河川",
+      "isMetadata": false
+    }
+  },
+  "generatedAt": "2026-12-16_19:39:48",
+  "examiner": {
+    "generatedAtJST": "2026-12-16_19:39:49",
+    "file": "geojson\\A31a_42_25_07_8202010001_10.geojson",
+    "sha512": "d98b7ca133755cc43e2bfdc3ba388a03617b6acc46eba9856939c7a9797142871e86820d92a7e660bc2519049d44a8b0e15e9c128bafef537d17c4f33d985c06",
+    "ext": ".geojson",
+    "sizeBytes": 172921,
+    "over100Mb": false,
+    "crc32": 2513448121,
+    "sha256": "8b240deee0cee70fdbf3e9863948611d46cc7ef0c44bad67b18b82455764f3ad",
+    "encoding": "UTF-8",
+    "contentErrors": [],
+    "geometricErrors": []
+  },
+  "validator": {
+    "base": "A31a_42_25_07_8202010001_10",
+    "sourceSha512": "d98b7ca133755cc43e2bfdc3ba388a03617b6acc46eba9856939c7a9797142871e86820d92a7e660bc2519049d44a8b0e15e9c128bafef537d17c4f33d985c06",
+    "generatedAtJST": "2026-12-16_20:39:39",
+    "resultFilename": "A31a_42_25_07_8202010001_10_validation.json",
+    "filenameChecks": {
+      "original": "A31a_42_25_07_8202010001_10.geojson",
+      "safe": "A31a_42_25_07_8202010001_10",
+      "mojibakeDetected": true,
+      "mojibakeReason": "Filename contained mojibake; repaired via mojibakeAvoider"
+    },
+    "products": {
+      "full": {
+        "geojson": null,
+        "topojson": null,
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      },
+      "attrSlimmed": {
+        "geojson": null,
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      },
+      "geoSlimmed": {
+        "geojson": null,
+        "topojson": {
+          "slim": null
+        },
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      }
+    },
+    "counts": {
+      "generatedFiles": 0,
+      "validatedFiles": 0,
+      "skippedFiles": []
+    },
+    "geojson": {
+      "format": "geojson",
+      "base": "A31a_42_25_07_8202010001_10",
+      "full": {
+        "sizeMB": "0.16",
+        "path": "E:/MyWorkspaces/pnpmManagedWS/TopoProject/Workspace/build/artifacts/ksj/temporary/valSrcDat/A31a_42_25_07_8202010001_10.geojson"
+      },
+      "attrSlimmed": null,
+      "geoSlimmed": null
+    },
+    "topojson": null,
+    "pmtiles": {
+      "format": "pmtiles",
+      "base": "A31a_42_25_07_8202010001_10",
+      "full": null,
+      "attrSlimmed": null,
+      "geoSlimmed": null
+    },
+    "gpkg": {
+      "format": "gpkg",
+      "base": "A31a_42_25_07_8202010001_10",
+      "full": null,
+      "geoSlimmed": null
+    },
+    "parquet": {
+      "format": "parquet",
+      "base": "A31a_42_25_07_8202010001_10",
+      "full": null,
+      "geoSlimmed": null
+    },
+    "warnings": [],
+    "zipInfoEntry": {
+      "originalGisFileName": "A31a-42-25_07_8202010001_10.geojson",
+      "sha512": "d98b7ca133755cc43e2bfdc3ba388a03617b6acc46eba9856939c7a9797142871e86820d92a7e660bc2519049d44a8b0e15e9c128bafef537d17c4f33d985c06",
+      "sha512_full": "d98b7ca133755cc43e2bfdc3ba388a03617b6acc46eba9856939c7a9797142871e86820d92a7e660bc2519049d44a8b0e15e9c128bafef537d17c4f33d985c06",
+      "entrySizeBytes": 172921,
+      "mb": 0.16491031646728516,
+      "over100": false,
+      "files": [
+        {
+          "normalizedPath": "42_家屋倒壊等氾濫想定区域_河岸侵食/A31a-42-25_07_8202010001_10.geojson",
+          "fileName": "A31a-42-25_07_8202010001_10.geojson",
+          "baseName": "A31a-42-25_07_8202010001_10",
+          "ext": ".geojson",
+          "jsSafeBaseName": "A31a_42_25_07_8202010001_10",
+          "jsSafeName": "A31a_42_25_07_8202010001_10_geojson",
+          "sha512_slice": "9ecc583ee41038f029f833ee95f530a5bf9b092c113b18ea6f3e332c31d2da6c5829311779815c698b1cffafb2cdee145c3a483fcff7e3bf338336ac6630df14",
+          "encoding": "UTF-8",
+          "parseResults": {
+            "type": "A31a",
+            "identifier": "A31a",
+            "year": 2025,
+            "regionCode": "07",
+            "childIdentifier": "42",
+            "assumed": "河岸浸食",
+            "riverCode": "8202010001",
+            "riverType": "洪水予報河川・水位周知河川",
+            "isMetadata": false
+          }
+        }
+      ]
+    }
+  },
+  "products": [
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07205.pmtiles",
+      "generatedAt": "2026-12-16T11:34:47.000Z",
+      "sha512": "503e474ad8fe3c54f36184cc37388a8332d3cc117daa011ba78b53b7479efbc951d64fb5da2b318f601716073a3c51b7c43e11bc3464643a7beeb4383736dfe4",
+      "fileSize": 62415
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07461.pmtiles",
+      "generatedAt": "2026-12-16T11:34:47.000Z",
+      "sha512": "9a6a8ecebc9b73d17fc42ea0a94a780a0d8b00bfd8921706298140029af073a1a7ad7445b3e76be915f70a091b2111f0f2eb18d2035cfed0c56fb140c96577b8",
+      "fileSize": 41709
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07464.pmtiles",
+      "generatedAt": "2026-12-16T11:34:47.000Z",
+      "sha512": "c3d74f65b84d51938faeef8d7e3a22419ef95ed565ec47eac06917aac6c9407ab48c413057b1087a0344b60047ac1e80354f2661d546f75761e07155090f462b",
+      "fileSize": 16309
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07465.pmtiles",
+      "generatedAt": "2026-12-16T11:34:47.000Z",
+      "sha512": "86a82e7b70e03b1acc484e4219adccd235792de8b612d9ea4010711cb36c6461687620b6808a70d7b11b86f3c56d990591c0bfc3827dffc85728d797def3ad8f",
+      "fileSize": 38757
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07466.pmtiles",
+      "generatedAt": "2026-12-16T11:34:47.000Z",
+      "sha512": "4159244b607a0f06ecbf457c4f7cca650bb0e778be28148a3371c33299ed85560cb4edb32964203100a2f89b82abdb34b2ee581450cb230b6f5cf78000c07924",
+      "fileSize": 13333
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07501.pmtiles",
+      "generatedAt": "2026-12-16T11:34:47.000Z",
+      "sha512": "0e304dacd549a5df5e12427b77a6e00e994c27608409d9b7dab50e2839138f465f5f6104ce1b22e8ce59e7274034641a6317854e57a2b5f3ca0a106b58171412",
+      "fileSize": 17845
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07205.gpkg.7z",
+      "generatedAt": "2026-12-16T11:42:36.749Z",
+      "sha512": "33cf02f9c5fd27c99591d920841ea460d6c96dcfaa7bde82939512c24948dfc066bd87a84d1c257c7d511c3489819d182ce895894ca9fc814aeb0fe7c2e7e543",
+      "fileSize": 30111
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07461.gpkg.7z",
+      "generatedAt": "2026-12-16T11:42:45.890Z",
+      "sha512": "c93e205649b647a65793bbf96001d63722555a848d6bef79915b2ae7514056557f6ef5aac04b3946ae29ace054e1a02272891b7ce0607c27558bf10c887d1c01",
+      "fileSize": 17005
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07464.gpkg.7z",
+      "generatedAt": "2026-12-16T11:42:56.155Z",
+      "sha512": "38fbe39788c7c89e15879fcd9b06805c7038e8aefca842d05833624ddce0eaf5e74b4c65400d3bdfbf75eb761480db8659c8a2fa71b3e826c8ba943a2778285c",
+      "fileSize": 7390
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07465.gpkg.7z",
+      "generatedAt": "2026-12-16T11:42:47.202Z",
+      "sha512": "7987bac5f16d3d8f3b8cc6c083c22ee68916186561e92581f9c341938f3fd89d565181b391f99dea68af12e247c56e4e435c9485579608f1c168bf47151e3771",
+      "fileSize": 15494
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07466.gpkg.7z",
+      "generatedAt": "2026-12-16T11:42:59.984Z",
+      "sha512": "d1e9f1a9119cb2a36177ef6186c5ec2e93ceb76fec3402dddb894771bdd1dd63796396a27713ad143a55f4bcadbb4a37196b422453f090674ad40d72fe8a79b4",
+      "fileSize": 5319
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07501.gpkg.7z",
+      "generatedAt": "2026-12-16T11:42:55.140Z",
+      "sha512": "ed93f12e6be5eece8dbc9845fbe88cc79204f35de315fa08f5ef7d5c003f2a99545a727ed930f7c4a09bc73715915c26b87398454128e56f37bd80a72707f0a3",
+      "fileSize": 7950
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07205.parquet.7z",
+      "generatedAt": "2026-12-16T11:43:06.343Z",
+      "sha512": "e6d59411418be226446496a33c3ae23412c555c795a92b2f1f15b4f8dd459b1e71bdc1ce4f112c8944ad5ede2b7107e76489c819be7ad7c03543f1bd976c9da5",
+      "fileSize": 35849
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07461.parquet.7z",
+      "generatedAt": "2026-12-16T11:43:11.905Z",
+      "sha512": "fdb5f255fcba226ee88a88ca34b355ff448283fd14909daac3e5b1f4fe06a5f018dc5aa8a38517fa585e7a21187520afb7379700840928f1fe2c0ceb1c92b6a7",
+      "fileSize": 23766
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07464.parquet.7z",
+      "generatedAt": "2026-12-16T11:43:22.374Z",
+      "sha512": "46a2fd6033de8470ee3d9d7ac51d457c91cb38dc5d2448ed264c532e8d874908e222835c4df049a2270177ba2e0a930f26b78e75739967607a979d1d82b354a0",
+      "fileSize": 12143
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07465.parquet.7z",
+      "generatedAt": "2026-12-16T11:43:16.046Z",
+      "sha512": "d65c4352d2c3194dab2ce5409187410532177c4b79fad5338dea218ae344cd015bc048993363e540d6ccfffa5b069918dc393a3f0ed411cd7520ca09ddcbc689",
+      "fileSize": 20552
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07466.parquet.7z",
+      "generatedAt": "2026-12-16T11:43:24.155Z",
+      "sha512": "7718584f0ec6afee94e823a8a07d403072ce84c908a20943941846bae31473b9bd9db587c2df6974749f79ead06b43f6ec176d26d673c7b256eb5ec7d8d19096",
+      "fileSize": 10048
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07501.parquet.7z",
+      "generatedAt": "2026-12-16T11:43:22.749Z",
+      "sha512": "b1a8826dbb8740b6db686a8ef4a08ec408aa12e1272b1ee9832ed93396fa0dea0e560af5dccd0d89875ed9fae0284f46fd8834c3403bf5d59b4b451c65047465",
+      "fileSize": 12308
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07205.topojson.7z",
+      "generatedAt": "2026-12-16T11:42:54.015Z",
+      "sha512": "e5bb0f11b2d79e98998f5c5ae1e406f62245d8604c3849ed37aed2f66b0d4500fd66b58d091729abbda22ed8642e5475e4902c699d45c9298f40b2022220515e",
+      "fileSize": 5929
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07461.topojson.7z",
+      "generatedAt": "2026-12-16T11:43:20.765Z",
+      "sha512": "384597db9d4ad26a04a139f6cc31fae4f462aa27f2c5fb185029b36c06224f14b72ead3b87e4ef6f4a4d105ebb14a03d149bc8bf59ef595ea3c662a1c02c0501",
+      "fileSize": 3517
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07464.topojson.7z",
+      "generatedAt": "2026-12-16T11:43:32.609Z",
+      "sha512": "a9145af3124d274de9a05c1141d14180093cc8af7975f517ef87f23c0e14e98a8a2dc8a062f8f9e42d67ceef9f32a8d58ab6765d4cdaf362bec4f30c0e34399c",
+      "fileSize": 1634
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07465.topojson.7z",
+      "generatedAt": "2026-12-16T11:43:21.077Z",
+      "sha512": "72bfa9b9e9fdf9b1562efde785faa755e3fd2a6ca86bf23c69bc277189c33eed44d454afa53ee6d48fab7d24ebfd589f9a948a4b6c1115dc90d28fdd23cb8043",
+      "fileSize": 2824
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07466.topojson.7z",
+      "generatedAt": "2026-12-16T11:43:34.624Z",
+      "sha512": "4e0dadad1cfccfafe2909d05f22c28c40101f46b6684754a75bfc7a5d73c8874fe56afe34cca05b95c4bfd03745c3080eef08e141713602e579fdaf3bec78671",
+      "fileSize": 1375
+    },
+    {
+      "fileName": "A31a_42_25_07_8202010001_10_07501.topojson.7z",
+      "generatedAt": "2026-12-16T11:43:31.484Z",
+      "sha512": "3a96e880fafd99923f4766af4bec13bd52d273bbab57b7369b19f02efbe5916d8814945ffd10f0129283b20ac5e55ced000626bffcbfa82c0eb7ec7d71823cba",
+      "fileSize": 1656
+    }
+  ]
+}

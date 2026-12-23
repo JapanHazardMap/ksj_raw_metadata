@@ -1,0 +1,257 @@
+{
+  "identity": {
+    "sha512": "56e1cf4c637487864f4da0974f943af4dd2e2fb466a2afe0ae4db56cdfb8b7980c46e6e696baf016ea3c3c0f95af9dc3cd45ad1a3a8f9f9d9287e881fa310899",
+    "jsSafeName": "A31a_41_25_12_1200460001_10.geojson",
+    "originalGisFileName": "A31a-41-25_12_1200460001_10.geojson"
+  },
+  "originalGisFileName": "A31a-41-25_12_1200460001_10.geojson",
+  "zip": {
+    "zipName": "A31a-25_12_10_GEOJSON.zip",
+    "zipBaseName": "A31a-25_12_10_GEOJSON",
+    "zipInformation": {
+      "generatedAtJST": "2026-12-17_04:28:25",
+      "path": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\src\\ksj\\originalZips\\A31a-25_12_10_GEOJSON.zip",
+      "baseName": "A31a-25_12_10_GEOJSON",
+      "jsSafeName": "A31a_25_12_10_GEOJSON",
+      "crc32": 2473313993,
+      "entryIdentity": "sha512",
+      "entriesSummary": {
+        "totalFiles": 116,
+        "largestEntry": {
+          "name": "A31a-20-25_12_1200080001_10.geojson",
+          "mb": 34.22283363342285,
+          "sizeBytes": 35885242
+        },
+        "over100MB": false,
+        "over500MB": false,
+        "over1GB": false,
+        "largeEntries": [],
+        "encoding": {
+          "result": "complexed",
+          "type": [
+            "UTF-8",
+            "SHIFT_JIS"
+          ]
+        },
+        "zipHash_full": "99288a39c0542468bc1a2fd1ec82354d58245a9c74bf07ca06e131cd787fc784e554a17b3f18f00c5e8ecd7de5c7f1ff4338efdc88ec240ba55095afa1d0dcac",
+        "zipHash_slice": "9599e33f4c461f845a5d80d9ccd3dd165d043b643edf72da74407d686979325029f0da18a59812d205d606c3d5a8b423b45aa079772ba4b255675f15e6df9854"
+      },
+      "original": "A31a-25_12_10_GEOJSON",
+      "identifier": "A31a",
+      "year": 2025,
+      "regionCode": "12",
+      "regionName": "千葉県",
+      "suffix": "10",
+      "riverType": "洪水予報河川・水位周知河川",
+      "fileType": "GEOJSON",
+      "category": "A31a"
+    }
+  },
+  "source": {
+    "fileName": "A31a_41_25_12_1200460001_10.geojson",
+    "sha512": "56e1cf4c637487864f4da0974f943af4dd2e2fb466a2afe0ae4db56cdfb8b7980c46e6e696baf016ea3c3c0f95af9dc3cd45ad1a3a8f9f9d9287e881fa310899",
+    "normalizedPath": "41_家屋倒壊等氾濫想定区域_氾濫流/A31a-41-25_12_1200460001_10.geojson",
+    "parseResults": {
+      "type": "A31a",
+      "identifier": "A31a",
+      "year": 2025,
+      "regionCode": "12",
+      "childIdentifier": "41",
+      "assumed": "氾濫流",
+      "riverCode": "1200460001",
+      "riverType": "洪水予報河川・水位周知河川",
+      "isMetadata": false
+    }
+  },
+  "generatedAt": "2026-12-17_07:12:36",
+  "examiner": {
+    "generatedAtJST": "2026-12-17_07:12:37",
+    "file": "geojson\\A31a_41_25_12_1200460001_10.geojson",
+    "sha512": "56e1cf4c637487864f4da0974f943af4dd2e2fb466a2afe0ae4db56cdfb8b7980c46e6e696baf016ea3c3c0f95af9dc3cd45ad1a3a8f9f9d9287e881fa310899",
+    "ext": ".geojson",
+    "sizeBytes": 179277,
+    "over100Mb": false,
+    "crc32": 4078910048,
+    "sha256": "4bf77e3a8c5dfb0b2e6dd92e6f42bc5040a45157bae8762727371ffef803061b",
+    "encoding": "UTF-8",
+    "contentErrors": [],
+    "geometricErrors": []
+  },
+  "validator": {
+    "base": "A31a_41_25_12_1200460001_10",
+    "sourceSha512": "56e1cf4c637487864f4da0974f943af4dd2e2fb466a2afe0ae4db56cdfb8b7980c46e6e696baf016ea3c3c0f95af9dc3cd45ad1a3a8f9f9d9287e881fa310899",
+    "generatedAtJST": "2026-12-17_08:13:20",
+    "resultFilename": "A31a_41_25_12_1200460001_10_validation.json",
+    "filenameChecks": {
+      "original": "A31a_41_25_12_1200460001_10.geojson",
+      "safe": "A31a_41_25_12_1200460001_10",
+      "mojibakeDetected": true,
+      "mojibakeReason": "Filename contained mojibake; repaired via mojibakeAvoider"
+    },
+    "products": {
+      "full": {
+        "geojson": null,
+        "topojson": null,
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      },
+      "attrSlimmed": {
+        "geojson": null,
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      },
+      "geoSlimmed": {
+        "geojson": null,
+        "topojson": {
+          "slim": null
+        },
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      }
+    },
+    "counts": {
+      "generatedFiles": 0,
+      "validatedFiles": 0,
+      "skippedFiles": []
+    },
+    "geojson": {
+      "format": "geojson",
+      "base": "A31a_41_25_12_1200460001_10",
+      "full": {
+        "sizeMB": "0.17",
+        "path": "E:/MyWorkspaces/pnpmManagedWS/TopoProject/Workspace/build/artifacts/ksj/temporary/valSrcDat/A31a_41_25_12_1200460001_10.geojson"
+      },
+      "attrSlimmed": null,
+      "geoSlimmed": null
+    },
+    "topojson": null,
+    "pmtiles": {
+      "format": "pmtiles",
+      "base": "A31a_41_25_12_1200460001_10",
+      "full": null,
+      "attrSlimmed": null,
+      "geoSlimmed": null
+    },
+    "gpkg": {
+      "format": "gpkg",
+      "base": "A31a_41_25_12_1200460001_10",
+      "full": null,
+      "geoSlimmed": null
+    },
+    "parquet": {
+      "format": "parquet",
+      "base": "A31a_41_25_12_1200460001_10",
+      "full": null,
+      "geoSlimmed": null
+    },
+    "warnings": [],
+    "zipInfoEntry": {
+      "originalGisFileName": "A31a-41-25_12_1200460001_10.geojson",
+      "sha512": "56e1cf4c637487864f4da0974f943af4dd2e2fb466a2afe0ae4db56cdfb8b7980c46e6e696baf016ea3c3c0f95af9dc3cd45ad1a3a8f9f9d9287e881fa310899",
+      "sha512_full": "56e1cf4c637487864f4da0974f943af4dd2e2fb466a2afe0ae4db56cdfb8b7980c46e6e696baf016ea3c3c0f95af9dc3cd45ad1a3a8f9f9d9287e881fa310899",
+      "entrySizeBytes": 179277,
+      "mb": 0.17097187042236328,
+      "over100": false,
+      "files": [
+        {
+          "normalizedPath": "41_家屋倒壊等氾濫想定区域_氾濫流/A31a-41-25_12_1200460001_10.geojson",
+          "fileName": "A31a-41-25_12_1200460001_10.geojson",
+          "baseName": "A31a-41-25_12_1200460001_10",
+          "ext": ".geojson",
+          "jsSafeBaseName": "A31a_41_25_12_1200460001_10",
+          "jsSafeName": "A31a_41_25_12_1200460001_10_geojson",
+          "sha512_slice": "f6411432a00465c77d495ffa636e4e7dd312905d58008822360e221c3273e0c63573fd3f9a571c9991745ad82bab44a5f3b2262e06316359304cb184a39c0bfd",
+          "encoding": "UTF-8",
+          "parseResults": {
+            "type": "A31a",
+            "identifier": "A31a",
+            "year": 2025,
+            "regionCode": "12",
+            "childIdentifier": "41",
+            "assumed": "氾濫流",
+            "riverCode": "1200460001",
+            "riverType": "洪水予報河川・水位周知河川",
+            "isMetadata": false
+          }
+        }
+      ]
+    }
+  },
+  "products": [
+    {
+      "fileName": "A31a_41_25_12_1200460001_10_12206.pmtiles",
+      "generatedAt": "2026-12-16T23:06:30.000Z",
+      "sha512": "1877a439663f82f34e507882b6d77fe808a982b67500bbbc6905ca2953365e3af8d6a25b591cab696a0804930e39ac1fff67a25faf1f57973dfce87352f42503",
+      "fileSize": 16838
+    },
+    {
+      "fileName": "A31a_41_25_12_1200460001_10_12225.pmtiles",
+      "generatedAt": "2026-12-16T23:06:30.000Z",
+      "sha512": "16ffbc7030635be079e5482b41a7acf34830d470e8149da6ad8fb160f8f86ddf727073df16e1a9f0acd13a089136cd50be36d5743197110c2198bfd436ed61c8",
+      "fileSize": 39513
+    },
+    {
+      "fileName": "A31a_41_25_12_1200460001_10_12229.pmtiles",
+      "generatedAt": "2026-12-16T23:06:31.000Z",
+      "sha512": "4eb2cceaeeef1fd9f4cf7a73f251427354a4e01f18d525f2b39be87ea52f090a8eb01b745804feee917e3afa807e56e5b137eaba3ff3ae1fc5477e7f539e5b08",
+      "fileSize": 18145
+    },
+    {
+      "fileName": "A31a_41_25_12_1200460001_10_12206.gpkg.7z",
+      "generatedAt": "2026-12-16T23:16:46.921Z",
+      "sha512": "a2ad760d09b366c613a838002f92d630524a11501d039ffa6ca8e52cf91cc9d3e0ebbd51143251986e6237a168429dc776811e9ad097a5b75563d50f37119f6c",
+      "fileSize": 17848
+    },
+    {
+      "fileName": "A31a_41_25_12_1200460001_10_12225.gpkg.7z",
+      "generatedAt": "2026-12-16T23:16:43.968Z",
+      "sha512": "91744b73a3dc4b4b2081252b348e63a793afbe56bc892045dca781fea6cf91682c573e6420ac95354cc0d590ed0ce5c19d4980f36ab4cf615de33e714d612345",
+      "fileSize": 25623
+    },
+    {
+      "fileName": "A31a_41_25_12_1200460001_10_12229.gpkg.7z",
+      "generatedAt": "2026-12-16T23:16:49.999Z",
+      "sha512": "2ac3527d36a47dfda1416307d2af2cfe9376c8cba7014b76ea2232de690e3af82f60918d606aeb277e6ae515ec8860d03cb290f6f18a4327f821ca45454563ca",
+      "fileSize": 12939
+    },
+    {
+      "fileName": "A31a_41_25_12_1200460001_10_12206.parquet.7z",
+      "generatedAt": "2026-12-16T23:17:09.296Z",
+      "sha512": "0a7ef5237fe42826c45dcd1a56e4fce303642ffcbaed8bfd84c6b43242281fb8b118a4defcce93eb9ee4176a383e7cc40fa5092f1c843e84e4cd1ce9199e0a00",
+      "fileSize": 26094
+    },
+    {
+      "fileName": "A31a_41_25_12_1200460001_10_12225.parquet.7z",
+      "generatedAt": "2026-12-16T23:17:08.249Z",
+      "sha512": "7247a93c6dcea9f3d19261d8fd298344b2cbae86737647b669bd25c8e590059830a382cab0f27d8372e41145b3565ccf3ea47598815007d0b20b882e16c3bf4d",
+      "fileSize": 33702
+    },
+    {
+      "fileName": "A31a_41_25_12_1200460001_10_12229.parquet.7z",
+      "generatedAt": "2026-12-16T23:17:13.187Z",
+      "sha512": "ced8daf67c6aafd182a6caec9e6914aa58a7d4ef5f4d65408630bf66e24dcc94e211fb5934f25e561b0d9220e00d22d4c5192d856d215a3c8a5c99a181cd2f92",
+      "fileSize": 18585
+    },
+    {
+      "fileName": "A31a_41_25_12_1200460001_10_12206.topojson.7z",
+      "generatedAt": "2026-12-16T23:17:26.249Z",
+      "sha512": "37d386817c9e82b34ab3f1c2ee34eb245f62927a09c34f8146303379d53d71b9d0581ad5a9203d3effd29c258adea2cb95ff566eda81e2ea7acb3c39d69fab44",
+      "fileSize": 2158
+    },
+    {
+      "fileName": "A31a_41_25_12_1200460001_10_12225.topojson.7z",
+      "generatedAt": "2026-12-16T23:17:15.640Z",
+      "sha512": "2645e05f16cd8662e5b4cc472720d1ded3bef59e5d658d79ee6252f711425a4fe7e7ff4237bc936ca9b95e67556a90bcde1358729a3908b027cf53413b05b596",
+      "fileSize": 4633
+    },
+    {
+      "fileName": "A31a_41_25_12_1200460001_10_12229.topojson.7z",
+      "generatedAt": "2026-12-16T23:17:27.296Z",
+      "sha512": "8a754d7d4f04b7ad23a5054a539ed4ba41a0196b415575369438a2fa698ba539edf3f32cb04797fac809cab31f577e875f3bd69b6557d111ea0f09d69d19420d",
+      "fileSize": 2047
+    }
+  ]
+}

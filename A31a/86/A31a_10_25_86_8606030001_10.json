@@ -1,0 +1,908 @@
+{
+  "identity": {
+    "sha512": "89af456782467c88bd1cc66376023b596b18cdf3a69a62b556e0ca137c209b6fd8cc5ce919d397e661760f75cd9b35ffb37d64ac7f5d6f7a539838c6f3bca067",
+    "jsSafeName": "A31a_10_25_86_8606030001_10.geojson",
+    "originalGisFileName": "A31a-10-25_86_8606030001_10.geojson"
+  },
+  "originalGisFileName": "A31a-10-25_86_8606030001_10.geojson",
+  "zip": {
+    "zipName": "A31a-25_86_10_GEOJSON.zip",
+    "zipBaseName": "A31a-25_86_10_GEOJSON",
+    "zipInformation": {
+      "generatedAtJST": "2026-12-21_22:14:33",
+      "path": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\src\\ksj\\originalZips\\A31a-25_86_10_GEOJSON.zip",
+      "baseName": "A31a-25_86_10_GEOJSON",
+      "jsSafeName": "A31a_25_86_10_GEOJSON",
+      "crc32": 1282804475,
+      "entryIdentity": "sha512",
+      "exists": true,
+      "sizeBytes": 68288524,
+      "mb": 65.1250114440918,
+      "over100": false,
+      "entriesSummary": {
+        "totalFiles": 123,
+        "largestEntry": {
+          "name": "A31a-20-25_86_8606070001_10.geojson",
+          "mb": 59.50527572631836,
+          "sizeBytes": 62395804
+        },
+        "over100MB": false,
+        "over500MB": false,
+        "over1GB": false,
+        "largeEntries": [],
+        "encoding": {
+          "result": "complexed",
+          "type": [
+            "UTF-8",
+            "SHIFT_JIS"
+          ]
+        },
+        "zipHash_full": "5520414e16f027ecd221c12038b294f968df08e3be14fc02291d6c4fab313f022d19ce12221f3ec636f3aa2b8bc84a3db68b74737a4ce8dd91b67d9ad8245d52",
+        "zipHash_slice": "adff9012e48882b8c48fa2fe68fa794309d9b6317a375ab5defe49139240900ccc0608bddb1ed9eb63da4b8c3b6efb2f0815eda3db624517a5ea4e17ee05aa56"
+      },
+      "original": "A31a-25_86_10_GEOJSON",
+      "identifier": "A31a",
+      "year": 2025,
+      "regionCode": "86",
+      "regionName": "近畿地方整備局",
+      "suffix": "10",
+      "riverType": "洪水予報河川・水位周知河川",
+      "fileType": "GEOJSON",
+      "category": "A31a"
+    }
+  },
+  "source": {
+    "fileName": "A31a_10_25_86_8606030001_10.geojson",
+    "sha512": "89af456782467c88bd1cc66376023b596b18cdf3a69a62b556e0ca137c209b6fd8cc5ce919d397e661760f75cd9b35ffb37d64ac7f5d6f7a539838c6f3bca067",
+    "normalizedPath": "10_計画規模/A31a-10-25_86_8606030001_10.geojson",
+    "parseResults": {
+      "type": "A31a",
+      "identifier": "A31a",
+      "year": 2025,
+      "regionCode": "86",
+      "childIdentifier": "10",
+      "assumed": "計画規模",
+      "riverCode": "8606030001",
+      "riverType": "洪水予報河川・水位周知河川",
+      "isMetadata": false
+    }
+  },
+  "generatedAt": "2026-12-23_02:22:06",
+  "examiner": {
+    "generatedAtJST": "2026-12-23_02:22:17",
+    "file": "geojson\\A31a_10_25_86_8606030001_10.geojson",
+    "sha512": "89af456782467c88bd1cc66376023b596b18cdf3a69a62b556e0ca137c209b6fd8cc5ce919d397e661760f75cd9b35ffb37d64ac7f5d6f7a539838c6f3bca067",
+    "ext": ".geojson",
+    "sizeBytes": 29700377,
+    "over100Mb": false,
+    "crc32": 945700947,
+    "sha256": "757fdd3a1d720b1c392306b157b618d9e75e0ff8a9b2807e3aac43a0feafcc12",
+    "encoding": "UTF-8",
+    "contentErrors": [],
+    "geometricErrors": []
+  },
+  "validator": {
+    "base": "A31a_10_25_86_8606030001_10",
+    "sourceSha512": "89af456782467c88bd1cc66376023b596b18cdf3a69a62b556e0ca137c209b6fd8cc5ce919d397e661760f75cd9b35ffb37d64ac7f5d6f7a539838c6f3bca067",
+    "generatedAtJST": "2026-12-23_03:51:27",
+    "resultFilename": "A31a_10_25_86_8606030001_10_validation.json",
+    "filenameChecks": {
+      "original": "A31a_10_25_86_8606030001_10.geojson",
+      "safe": "A31a_10_25_86_8606030001_10",
+      "mojibakeDetected": true,
+      "mojibakeReason": "Filename contained mojibake; repaired via mojibakeAvoider"
+    },
+    "products": {
+      "full": {
+        "geojson": null,
+        "topojson": null,
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      },
+      "attrSlimmed": {
+        "geojson": null,
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      },
+      "geoSlimmed": {
+        "geojson": null,
+        "topojson": {
+          "slim": null
+        },
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      }
+    },
+    "counts": {
+      "generatedFiles": 0,
+      "validatedFiles": 0,
+      "skippedFiles": []
+    },
+    "geojson": {
+      "format": "geojson",
+      "base": "A31a_10_25_86_8606030001_10",
+      "full": {
+        "sizeMB": "28.32",
+        "path": "E:/MyWorkspaces/pnpmManagedWS/TopoProject/Workspace/build/artifacts/ksj/temporary/valSrcDat/A31a_10_25_86_8606030001_10.geojson"
+      },
+      "attrSlimmed": null,
+      "geoSlimmed": null
+    },
+    "topojson": null,
+    "pmtiles": {
+      "format": "pmtiles",
+      "base": "A31a_10_25_86_8606030001_10",
+      "full": null,
+      "attrSlimmed": null,
+      "geoSlimmed": null
+    },
+    "gpkg": {
+      "format": "gpkg",
+      "base": "A31a_10_25_86_8606030001_10",
+      "full": null,
+      "geoSlimmed": null
+    },
+    "parquet": {
+      "format": "parquet",
+      "base": "A31a_10_25_86_8606030001_10",
+      "full": null,
+      "geoSlimmed": null
+    },
+    "warnings": [],
+    "zipInfoEntry": {
+      "originalGisFileName": "A31a-10-25_86_8606030001_10.geojson",
+      "sha512": "89af456782467c88bd1cc66376023b596b18cdf3a69a62b556e0ca137c209b6fd8cc5ce919d397e661760f75cd9b35ffb37d64ac7f5d6f7a539838c6f3bca067",
+      "sha512_slice": "6827ddaefae94e33e04d041216525a73caa5fbe249e017897dd870ebf543a412b4744070dce951d25790714ed2fe2e6001346845a9780386014be7bba537e53d",
+      "entrySizeBytes": 29700377,
+      "mb": 28.32448673248291,
+      "over100": false,
+      "files": [
+        {
+          "normalizedPath": "10_計画規模/A31a-10-25_86_8606030001_10.geojson",
+          "fileName": "A31a-10-25_86_8606030001_10.geojson",
+          "baseName": "A31a-10-25_86_8606030001_10",
+          "ext": ".geojson",
+          "jsSafeBaseName": "A31a_10_25_86_8606030001_10",
+          "jsSafeName": "A31a_10_25_86_8606030001_10_geojson",
+          "encoding": "UTF-8",
+          "parseResults": {
+            "type": "A31a",
+            "identifier": "A31a",
+            "year": 2025,
+            "regionCode": "86",
+            "childIdentifier": "10",
+            "assumed": "計画規模",
+            "riverCode": "8606030001",
+            "riverType": "洪水予報河川・水位周知河川",
+            "isMetadata": false
+          }
+        }
+      ]
+    }
+  },
+  "products": [
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27109.pmtiles",
+      "generatedAt": "2026-12-22T17:29:51.000Z",
+      "sha512": "878a3785ad362c2d0f987f53f16d3a5c9dc38ac218d894ceced17b3a3b8885a9c44180d76552f2f536b1696a2fdb4330c2fcb37078b44b656d25ce8c6df0afe0",
+      "fileSize": 11143
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27111.pmtiles",
+      "generatedAt": "2026-12-22T17:29:51.000Z",
+      "sha512": "3ea8fb1696e8f2b4dd04007966721af62864d288e423bd5031cbbb39b46d02fa4956431e81491c4067306a526308f5a57ba73a15a096f0e39efbd40f7001a060",
+      "fileSize": 6209
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27115.pmtiles",
+      "generatedAt": "2026-12-22T17:29:42.000Z",
+      "sha512": "81fc6dac5a66d15c2c08b8918b9a70b1801ec6d06e1303173ec21a4611e12f458efee251487ec8f682ea5e6527efecb6800d450b7091ebb3a1d09db1eaa4af61",
+      "fileSize": 210225
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27116.pmtiles",
+      "generatedAt": "2026-12-22T17:29:41.000Z",
+      "sha512": "0bad57584f666e206c2a2b6f902b5c7b1bdb043a230232115dbbe44f7642f032b90030ba270915e331e591eff98946efab41a3608a5c5696edfe5bf91914ee37",
+      "fileSize": 269137
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27118.pmtiles",
+      "generatedAt": "2026-12-22T17:29:50.000Z",
+      "sha512": "493d3eb1a88dd51e615047206ea0b55a6c81618c7e9cfd74bdae66856d3892716f652a000936082e2597a7c47045ffd8ba7dc7dbc3690709d3ac722bd0d09e01",
+      "fileSize": 40352
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27119.pmtiles",
+      "generatedAt": "2026-12-22T17:29:51.000Z",
+      "sha512": "221854b4456451c53e3c186c86a8f9d973152d61bcad5f10b360259ac8390dee848501b6d05273a00f9bb0585fef39271c962fb756ae60d306bcb5e8cfcea69f",
+      "fileSize": 10003
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27120.pmtiles",
+      "generatedAt": "2026-12-22T17:29:35.000Z",
+      "sha512": "6eed2d8fe4a2d05e537987cc9094e8de379bbd4ca60abbc07b6049ddebba65fa2182a6196458cb3696a2daf688ade6139647ea0839b3583c67af0fb47648444c",
+      "fileSize": 319472
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27121.pmtiles",
+      "generatedAt": "2026-12-22T17:29:38.000Z",
+      "sha512": "99f078fbd1e68293399eab10964224d9130a5a615718e162a232659ac0362a1653b6ca6dca951fec95aa2fd257d93e857239d2e582e2a0035d38296cea7f1f2e",
+      "fileSize": 365951
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27122.pmtiles",
+      "generatedAt": "2026-12-22T17:29:44.000Z",
+      "sha512": "cc5fa3467b4e0fb71084db43387bdb14b805332a2b83e484162f3ab7ffa5e949799ff888f9469d82175b735fe18aea8c7cd012b25495520ded31439e93b44e4a",
+      "fileSize": 215798
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27125.pmtiles",
+      "generatedAt": "2026-12-22T17:29:31.000Z",
+      "sha512": "903457ad47e8401f83e94ed21b6ff293b57a863edcf9a4ef9bae9fd92085b6998005413c3ad9b2615c0d69a27ad171e098b0ea8d32c5a8fea01a4b104167baee",
+      "fileSize": 380811
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27126.pmtiles",
+      "generatedAt": "2026-12-22T17:29:19.000Z",
+      "sha512": "f6928fee99301bdb8f33d8d2457c090d114515ad3a7bb0dc5d6eba735bdd4c892456affe054b88158045ffdbc8bd88cc105c70e4ca56eb563cc2761d6a284c28",
+      "fileSize": 889281
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27141.pmtiles",
+      "generatedAt": "2026-12-22T17:29:29.000Z",
+      "sha512": "a15dc1bca510f5e8e1829757a6dcaff7b0c7e9273c35391d5c05c7cc0edd9dfd970b32668e26028115d6dc1938581c448029fcc910d9e48bc228bca0a796eddb",
+      "fileSize": 659258
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27146.pmtiles",
+      "generatedAt": "2026-12-22T17:29:49.000Z",
+      "sha512": "eb896b3b784cb6b2d986166de7490a3d7e851cc05951fd2e8e5ae5e0f18a40757a1e8ef4c440570f1849222157200170f3920f8b93cdc2ee0b9a82dfa7334e57",
+      "fileSize": 48343
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27212.pmtiles",
+      "generatedAt": "2026-12-22T17:29:23.000Z",
+      "sha512": "36624e0bf5c5b4d15ad7170f2dcee261ccca480b90241e3faf27b573986a5806224f2a0107b7314cd32dbae172b42aa7f097466316afa0079fe6904e8fdfe112",
+      "fileSize": 602519
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27217.pmtiles",
+      "generatedAt": "2026-12-22T17:29:36.000Z",
+      "sha512": "bd69cab3b23c38e84082828d140e7956d65371035a2bfd5504a44ee922c8fbe7549196bcdfb8ea4737aa3c11eff2a5e2a99d2bb076885c323fb4fa1327f300f8",
+      "fileSize": 303426
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27221.pmtiles",
+      "generatedAt": "2026-12-22T17:29:47.000Z",
+      "sha512": "a7b7033c63b0a85aed53216d6304a6fc76bbe3e4654b4deec1ec67abd0d0d92014676e9b8f3166ad36b1345342fd104c67aa59f719e9b235ece9fef845ac132a",
+      "fileSize": 88669
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27222.pmtiles",
+      "generatedAt": "2026-12-22T17:29:50.000Z",
+      "sha512": "6c34f338a2b37c67df954db42a09d1f9224a6dd651aa09f66421a5ccd497e44434a14927f18c01bd04c06c1b42e555e285f58182a97d6dce052369883d902c20",
+      "fileSize": 46566
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27226.pmtiles",
+      "generatedAt": "2026-12-22T17:29:39.000Z",
+      "sha512": "629f1736bfdeacd23bb61ae29f08a3192fafdd05bbf943375581e916337da3c72c4f6362d2fea7afbdb9fa78316ee45290f35a618bc430da5689bc0d42dcbc80",
+      "fileSize": 239030
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27227.pmtiles",
+      "generatedAt": "2026-12-22T17:29:50.000Z",
+      "sha512": "7a60f1aa341a4620f3c4b2cb80d817b5550a1fd90362c1e16d3d5049413e22fe1b5e19c8a2ebe92c01140b3a91b29ad21965da7dd0cd50ad2cb4a810f5e4018e",
+      "fileSize": 62051
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29201.pmtiles",
+      "generatedAt": "2026-12-22T17:29:50.000Z",
+      "sha512": "033e96347debe0af0380bf92ddb8a26e87dd5381785fa16c0a3734e293373ac2fa63bd58ad21284cb7aa6babc8b6a1fb5a73a3c49533651fb206becd860f9d14",
+      "fileSize": 32864
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29203.pmtiles",
+      "generatedAt": "2026-12-22T17:29:26.000Z",
+      "sha512": "d4cce1b796d9ed31fdb497f183c8f7ca72ed93516138b4441d92a251c960210c3e19183ed9b678f155fdcb25134363dfa7ea1e22d03785ce811b75096d7403f2",
+      "fileSize": 493834
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29204.pmtiles",
+      "generatedAt": "2026-12-22T17:29:51.000Z",
+      "sha512": "34b6c9eaf6780d39ef389b3dc0b39f611cc44b60c9301ec9ba94a585273a8609531f7ecf706019c824101dbb21edb0a99d9136a2b6ee3cef7831e81dfcd88bf5",
+      "fileSize": 15422
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29343.pmtiles",
+      "generatedAt": "2026-12-22T17:29:49.000Z",
+      "sha512": "cb1509f65a36281c066f415e5975c14eb81d1631cfe38ee4322a1f06e19ed892c285aab8ae55e4e31f961a1748afe0716d253dd505a5e55308374c4ac1467f75",
+      "fileSize": 74660
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29344.pmtiles",
+      "generatedAt": "2026-12-22T17:29:46.000Z",
+      "sha512": "4461884b5b4323e92a1e7f0a49a620f602aa92f910bc35120d8e952d7baf745c832adebd0406c4b7af0bbad6e7d1fd6c30f104e573bea5320bb8292c5760ebec",
+      "fileSize": 171864
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29345.pmtiles",
+      "generatedAt": "2026-12-22T17:29:45.000Z",
+      "sha512": "68e38c8584389552da8ce00861acaa5fb8841d9d521506ae893aa3268d7794e982570a10fedba30b5bdaaffb2ec1f3f4c412d42f1faec0b675c4f363584f07a7",
+      "fileSize": 126759
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29361.pmtiles",
+      "generatedAt": "2026-12-22T17:29:33.000Z",
+      "sha512": "d9f9f3a9473df2b172949321203887b3b4e94857f9f1da7a7d8ea90817b06d11d1e2053a55e86e1fb9ff7f2bf1da08979869159478949291e57afa9a7a598821",
+      "fileSize": 198712
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29362.pmtiles",
+      "generatedAt": "2026-12-22T17:29:51.000Z",
+      "sha512": "db1b4ff5bd30853ae3f8e481ecf62688ced0934ff8a128fd90aae06d12dc8c80e2393a0f3ae3f3e44e029a1d5829dbf3931aad14d080784aaa6e600f33e4dfa8",
+      "fileSize": 19261
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29425.pmtiles",
+      "generatedAt": "2026-12-22T17:29:46.000Z",
+      "sha512": "8c0bcde305002371ea3d8cb6dcc172119e2998fe4ab8c4257bc77bb36e3d97029d4bbaac54f437a498cc2394622be4ca2e1ca71537bee44e82bee17ce9c09f4e",
+      "fileSize": 175099
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29426.pmtiles",
+      "generatedAt": "2026-12-22T17:29:48.000Z",
+      "sha512": "7ecd9945932bcfa78473309df8d718a88c19775716a96efbe9339ca5fd0c206ac4d40187106d54b2468583015f052ec84afaff630e73edc6d932091bd294ff89",
+      "fileSize": 64462
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29427.pmtiles",
+      "generatedAt": "2026-12-22T17:29:48.000Z",
+      "sha512": "d69d2f7e59e645d657c979eb9bda81a3eae69e51bf51a1fd3e96e15900b5c0b815f7622d417438dc9da9c69e237d6eb2f25973f42916c46704d7aa0424d172fd",
+      "fileSize": 75700
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27109.gpkg.7z",
+      "generatedAt": "2026-12-22T18:58:16.106Z",
+      "sha512": "aa7cb93428ffaccca481c17de1f2ec39725c484373a69a60f632ec23183d0a1b92aa2d3ae524876dffe13b6b66d355632da86ae9d988fd625129847e7465722d",
+      "fileSize": 5283
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27111.gpkg.7z",
+      "generatedAt": "2026-12-22T18:58:16.090Z",
+      "sha512": "7ab137d40fa88004db4b3bf3f5c471cd775bc8c663a8f95496493e57be6984a1e592739c62b908b3454336532ae2433608d144cbbbc3009a9bcb34c42ef90f8a",
+      "fileSize": 4452
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27115.gpkg.7z",
+      "generatedAt": "2026-12-22T18:55:58.746Z",
+      "sha512": "5999703212b310ceacfeb402827e413ba331bb4bbf0fdf059bbe5b9c5b149f86a9382c2d5c5cffca3ad7b381aac44c01b8b5601c9f51369bba20ef52e5a9702a",
+      "fileSize": 130639
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27116.gpkg.7z",
+      "generatedAt": "2026-12-22T18:55:53.465Z",
+      "sha512": "c8fe04393d802613e944c2f093308c901aee311fcc836781ea03280ebfdbfe8a0796866535ffecba33e8f36d6725b6b487f84e2f5d1abdf9ced1a68f30237edc",
+      "fileSize": 159024
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27118.gpkg.7z",
+      "generatedAt": "2026-12-22T18:57:23.918Z",
+      "sha512": "b72ab01b20645d673b83b795537babcead7ccadb962284fd31d526f0abac99fe16a02b419c686b9112897de2aaf041a233f7257859decc9944f6e81920546581",
+      "fileSize": 22604
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27119.gpkg.7z",
+      "generatedAt": "2026-12-22T18:58:22.903Z",
+      "sha512": "f6975aeafedb904fa45660d0c3f4a897399747d59d226d59d7cf77540e2917a4d1ac9f040d13cbd280c7404d1992de514af9edcf2cb619bc85761da0d2e7edb0",
+      "fileSize": 4497
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27120.gpkg.7z",
+      "generatedAt": "2026-12-22T18:55:42.559Z",
+      "sha512": "48b09eb2609e544966d014e79740f062c93aff69fd53489d5f9c9ee2c797c2cf91f9d11dca99a089be11e4d6b1f3bca3c8605419ba0b2b38cf784ee880e12662",
+      "fileSize": 183816
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27121.gpkg.7z",
+      "generatedAt": "2026-12-22T18:55:46.856Z",
+      "sha512": "c0fee65329851f50862483185ea28ac89b225dfe92f852333fe2b9b4632bea8069b64ee6448acb74c683322e5b994b240218db9e5000a1e318fbac493516c74e",
+      "fileSize": 178860
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27122.gpkg.7z",
+      "generatedAt": "2026-12-22T18:55:58.481Z",
+      "sha512": "534a25e040fe3becf98d51c90076a8444811dc8cb453c0625f93cee781d74f48efafb077ca0af086eb113c8bcebd9a4a25b8ecae7801e37e2c09fde2f44b8fb8",
+      "fileSize": 134403
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27125.gpkg.7z",
+      "generatedAt": "2026-12-22T18:55:24.575Z",
+      "sha512": "c6895edeca937b94125a09fdd3571a3a76dff8c466635b25026626c484b204bb8960f94dfb1fa73df6985ff8418ccbbe1af4bad8ea5b03f5e87edb881372f23b",
+      "fileSize": 241201
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27126.gpkg.7z",
+      "generatedAt": "2026-12-22T18:54:16.325Z",
+      "sha512": "69b30ab80a1d309c9f6e0ac9895a95e871de64560230c872f2c055cf6adefb6db331e44803e89f0ed876bc7223091c634be392d60dec957088df905b30900567",
+      "fileSize": 564653
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27141.gpkg.7z",
+      "generatedAt": "2026-12-22T18:55:14.325Z",
+      "sha512": "2a9b8559be5b2750e6ed37e385e72ff3afba6b1807e5a8f1bd1b919116588bfdbc62c792fa2c6cad840e463e12f4daf304b80009947042d0a44c13b8113c083d",
+      "fileSize": 296813
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27146.gpkg.7z",
+      "generatedAt": "2026-12-22T18:56:59.278Z",
+      "sha512": "ce761063f48dbd2130b616efe0a7c77de81abccfeb5944557d3e3290c3ff061ddf2bfd33e1b3cb3386458b41b46fa47d9b841dcc108deb6af4453fbca8adcbf2",
+      "fileSize": 34562
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27212.gpkg.7z",
+      "generatedAt": "2026-12-22T18:54:48.137Z",
+      "sha512": "ee1033ae3bed090e8a4314c21d02d9c804adea1572107d4cd9cb19e187633ace3806bbe9e6604509d15c7297c37c18950fbb1bb6119d07e6890780cdd58cb2f4",
+      "fileSize": 387993
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27217.gpkg.7z",
+      "generatedAt": "2026-12-22T18:55:45.793Z",
+      "sha512": "b5cd8c4f31a7db5b847ffd17a70bb13acb90afd1fe80d6115ac546d333bf4153e65a19ffdf4f3f8d0d2e87d1de693b363c36aac65b5359bd8439091abd036ead",
+      "fileSize": 180872
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27221.gpkg.7z",
+      "generatedAt": "2026-12-22T18:56:33.246Z",
+      "sha512": "5c92e40ff88aa270c48d68635ceafac9eb29f88924ac6eba2e2e8bee5c02bc063006f63ab5da2bfde8847db2aeb27cc95a54586e45fd3c45e6657f64e9712f78",
+      "fileSize": 63723
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27222.gpkg.7z",
+      "generatedAt": "2026-12-22T18:57:14.981Z",
+      "sha512": "3150b1553686e5680b158cece574add1c87e959e4f59f5a8685187c179eba4e2149d5bc458a799a3080c4f6ba9302652f3351f31d40c9131da49dc1bf50832da",
+      "fileSize": 25729
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27226.gpkg.7z",
+      "generatedAt": "2026-12-22T18:55:50.418Z",
+      "sha512": "e4b6009f2eb4bf984bb1673f5a6d7b0577d78193f23c59bed2de4aa06ea71e358f3251facea6c0518f5b0886d6faac66e3b2c008faed5df969e5fb46c8df207c",
+      "fileSize": 158149
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27227.gpkg.7z",
+      "generatedAt": "2026-12-22T18:57:08.418Z",
+      "sha512": "d08204b1ea1f887499faedcd63e53f018376f592ec06b7fc87b0b20fdb92f7f87c6dec4160941f8968492d0b0c98754244bb33640b47695226310d7dba9cfef6",
+      "fileSize": 35865
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29201.gpkg.7z",
+      "generatedAt": "2026-12-22T18:57:19.731Z",
+      "sha512": "4aad3c729e04a68b2111e99cbcc3036eb02bf4c999b03969a57c437469823eb389db21c25fae74026c89f542883d9dea76842fc41f2bc32aa35e689afae4696c",
+      "fileSize": 23164
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29203.gpkg.7z",
+      "generatedAt": "2026-12-22T18:54:57.418Z",
+      "sha512": "e83fbfe5649a070a11553bc5531d334fa63a68af6e0cc19cbe10c950e5a55c4995182486c822358ecf5dbfe48dd001b7ca023593a51f90061ad6bc0bd2558b9e",
+      "fileSize": 347704
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29204.gpkg.7z",
+      "generatedAt": "2026-12-22T18:57:44.309Z",
+      "sha512": "06ec7dd7a317a2d22b9fa6a9274961d3b8ea4cd514cb6ca0e3faf7f998271bc066c9bf054b51aeabe881a38aa1a6dd37da01b2de677e6d6810eda61f5c668836",
+      "fileSize": 10593
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29343.gpkg.7z",
+      "generatedAt": "2026-12-22T18:57:01.637Z",
+      "sha512": "2fcd657e1fa5bc1357aa3f61a60e13077a25b641c1a44cb565f6ec733f4ecb1da3c57cca81259594bd3bc67486b1187fcd253f3cf240581e51af20417e2c0379",
+      "fileSize": 33489
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29344.gpkg.7z",
+      "generatedAt": "2026-12-22T18:56:17.246Z",
+      "sha512": "b0b23010347dd04a2e9215c25ffc32635a3a3e26f7179cf14717ec0d3f72aa8cea8ac525360c32713ca7c41ca283a3f882b5b5e45f19c24da364371e26f98848",
+      "fileSize": 92192
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29345.gpkg.7z",
+      "generatedAt": "2026-12-22T18:56:12.106Z",
+      "sha512": "003b29eec7ef93b34ca4dc04ecf32727d071d8c65b61337a5ba90702bf2412eab9267bdc5859f56cd054fb5afa911a8381ed48615c120c8bfe80d699423bd837",
+      "fileSize": 93321
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29361.gpkg.7z",
+      "generatedAt": "2026-12-22T18:55:47.356Z",
+      "sha512": "8c3930daf9601e274bca68417271eb3a497d4907ae16f3bd59b10886cce16fca9788e244f6dbb078763227d06c8311fc263c1264badb0b2930011c2b101370c3",
+      "fileSize": 164695
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29362.gpkg.7z",
+      "generatedAt": "2026-12-22T18:57:35.887Z",
+      "sha512": "e9534b3fb7e8557bc568bccea0ac93900e3baa9be95cd944a6c1bc69eaacb10d0dac7e23c94d5bf564d99c674040d72cf3272ec78e7dffc8173256a7ebaab03d",
+      "fileSize": 13110
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29425.gpkg.7z",
+      "generatedAt": "2026-12-22T18:56:16.012Z",
+      "sha512": "2ebfd29717370692c1a150883a6a2fa8f8418d52562e2b7c55646e938e7fba496f21bc89fdae7cc002dd0eaf08528c5ddc8f3427ecf57ebacc21f947949e5af0",
+      "fileSize": 81320
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29426.gpkg.7z",
+      "generatedAt": "2026-12-22T18:56:36.309Z",
+      "sha512": "1d309360f167118351ef7f5ff0b5ad108302e2435be86bd8e293f07e4417dc1c457083a3bf3065593be41b79c10dce255c2664ffb6e799cadea28172808efee7",
+      "fileSize": 54792
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29427.gpkg.7z",
+      "generatedAt": "2026-12-22T18:56:33.262Z",
+      "sha512": "eb7f519ec4dd6afa51c0329a7e0f1d647a7c4042e1141c063024f5b09d521496231df6410a0c7bba8048de4deb07bcddf661d1b1a65df70d8ab9f51c942f83d5",
+      "fileSize": 56895
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27109.parquet.7z",
+      "generatedAt": "2026-12-22T18:59:07.293Z",
+      "sha512": "c8957776885b1efee3e1338e8b3c16f5a3c07ae1543d6e6b3c8aec57512204b55b0c288f463d611be4c4a334b48761c6bf5faba1c440c30a3b6d20a2693a17fc",
+      "fileSize": 10038
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27111.parquet.7z",
+      "generatedAt": "2026-12-22T18:59:21.043Z",
+      "sha512": "80797eb57baff343ad35be0acf61ebb231eff83eabf588e8d071f58e562991169c7a9ef35fd9dfbb3d25900b290257775b8d8be0510edf6d0b9e2c3ca2e396ea",
+      "fileSize": 8696
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27115.parquet.7z",
+      "generatedAt": "2026-12-22T18:57:28.371Z",
+      "sha512": "cb617d6e73136114d2ecbd41a1967241235953a29b5c88e7b649f70c45d8bffb7f7e359d7f19c8ef9c60e385d52706c86b890c4fe4b5c5b79d4ec22cd838595e",
+      "fileSize": 120632
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27116.parquet.7z",
+      "generatedAt": "2026-12-22T18:57:20.168Z",
+      "sha512": "0c4e0b8ce99f3e1a9b46f2c462f8e3f638524c68bae67ab734ad58ba3340f9a4c7006c08e0402d81315765386d4e24985899d2d2deb5848c4764cf04eeb5caa9",
+      "fileSize": 159140
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27118.parquet.7z",
+      "generatedAt": "2026-12-22T18:58:39.809Z",
+      "sha512": "0ef391f770f4baece67684bd82b27863e7d611b88e0036ad887a37241ea237056cd5dfedd4123839914611e99965fbf46a0995f2aaf626579c1ccec298e75884",
+      "fileSize": 27201
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27119.parquet.7z",
+      "generatedAt": "2026-12-22T18:59:11.450Z",
+      "sha512": "16a8963182bc38dc7e1395d5b06138897387a4329fe81e8c212be8c078006a26d8db06a174718c5a95523119edd3676e339320a2a80ad29bdfc6ad995bbc7413",
+      "fileSize": 9165
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27120.parquet.7z",
+      "generatedAt": "2026-12-22T18:57:15.778Z",
+      "sha512": "7971acd11586aff426b079636669cd6a46869f3d1071e3dd5eefdff72841795d93cfab1127e206d380fd391a2825c672a751a0e565ccc138774d93c1eb171d91",
+      "fileSize": 175635
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27121.parquet.7z",
+      "generatedAt": "2026-12-22T18:57:17.965Z",
+      "sha512": "50ea3f77b96d09c78e784a36c96fbeffa57b0868cc33764c7fde3d4c5d807d105a9fa5e31942f422fcf086eecc43d6316a860c31d052f378f4236a12bf439952",
+      "fileSize": 176179
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27122.parquet.7z",
+      "generatedAt": "2026-12-22T18:57:26.762Z",
+      "sha512": "52403f037bc72fd02b090e13de01726d532e69f81799cf4e1cafbdcc17e78181fca86f8ef9aba15613167a4138e2f818ce38f57515d65d8aacc06ee064b56141",
+      "fileSize": 132607
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27125.parquet.7z",
+      "generatedAt": "2026-12-22T18:57:05.262Z",
+      "sha512": "e48ec4cb102268d91618db78482c4f67aa3ac7f80186c08c1058d25a300ee7bc6373329aeaef77a84c391d76208e2948118a1fc46fc20d6a03116d230d627ee7",
+      "fileSize": 228375
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27126.parquet.7z",
+      "generatedAt": "2026-12-22T18:56:21.512Z",
+      "sha512": "7144505da45280b63ebb6af53c60eae018f2b234352e5b6ac34614dde35ae3ed8f8bff33b185af2c312c283b8131f2949480f5942e7b972d0f5e7b406e488b82",
+      "fileSize": 526121
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27141.parquet.7z",
+      "generatedAt": "2026-12-22T18:56:57.340Z",
+      "sha512": "9a0456875c86db220c164abb6c51197d2649626b3c49f37d9b8fb2736b669dcee20a51571fd765f19b680499a140796b517d11572bed447fea585d7415330fcb",
+      "fileSize": 289145
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27146.parquet.7z",
+      "generatedAt": "2026-12-22T18:58:38.106Z",
+      "sha512": "9abddbf94408ae6048feeeaf3385c0e6a229067d924165b72a5adad05e4f55dd7faede818e1245f9fd13982292a38638a62cf8bcbbfb4493bb07d1693463dadf",
+      "fileSize": 32962
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27212.parquet.7z",
+      "generatedAt": "2026-12-22T18:56:41.512Z",
+      "sha512": "fb0a0bd6277b39ea105f3ff738d1b66915fd65c2256991f0bc2422835be314c07df8bb738135e5d43cc6721c55692b2cd509eb209ca71c77f4fcc059ef33eadc",
+      "fileSize": 358142
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27217.parquet.7z",
+      "generatedAt": "2026-12-22T18:57:18.809Z",
+      "sha512": "9e54cb156f2e9b1e8a8bf747fc535cb5b9a2f2fb3d4ca00764cd500499e937e2280a4e32bc16bdfb504e09f2b9c0a9d69c684fd79977590946c0e74adee4247c",
+      "fileSize": 162965
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27221.parquet.7z",
+      "generatedAt": "2026-12-22T18:58:14.637Z",
+      "sha512": "8d3f9e896404c40d6340b0809d656f8638181548da7811666b10df09c9393fd7181c24f8bc9fdd055aa1c35f829c10a29525554da966c5f33ab18978795012a5",
+      "fileSize": 54308
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27222.parquet.7z",
+      "generatedAt": "2026-12-22T18:58:41.793Z",
+      "sha512": "5b5c17143a79566513e8b9cef40f37cc1df20c3e56c3aa080b50bf99c17e2c4da508373a00515e3f286f2c39c08ec7fd60ea9bba788d8d784970e27101f21edc",
+      "fileSize": 26589
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27226.parquet.7z",
+      "generatedAt": "2026-12-22T18:57:24.965Z",
+      "sha512": "cb315bf7ba1cd759291519e80e20941a2adecc57b25d3582d381a8ae7e993b8040df72a0cb147b5304c59753bbdf0e7d956af6ba13e056d4097feb4241c505a8",
+      "fileSize": 143600
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27227.parquet.7z",
+      "generatedAt": "2026-12-22T18:58:31.028Z",
+      "sha512": "86ca1daff388600831108751f9c5ed4b3a4dff2d86d38c439977c03509bd41e84b5d7336a08a4b56a140d0ceb030628b6a79c29c4e80e18f2313752893116066",
+      "fileSize": 40648
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29201.parquet.7z",
+      "generatedAt": "2026-12-22T18:58:41.856Z",
+      "sha512": "6d4c1b19c6ecb85dc069ca0acdb86c53010901c8ab3681eb831a01357bdd13cc75cd80a976db2243d9b01a18ecbab9c28303f0b5ffa3f91e6fa286a03c69b807",
+      "fileSize": 26715
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29203.parquet.7z",
+      "generatedAt": "2026-12-22T18:56:46.309Z",
+      "sha512": "08c6a44c082826a3ce82939930e1036de7765992240b2cbf2e122a95f611ceee52ac9d16ece5248228a07277edc1f9f54df990087ee5fae4e1884b56f2670b7e",
+      "fileSize": 307778
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29204.parquet.7z",
+      "generatedAt": "2026-12-22T18:59:04.012Z",
+      "sha512": "d8f78765132f604c8d19d9d4f63e348f6d0b71831c621008e3b67d3ea1ab1ff0c17c86e6bd834cba316f430703aa3ba81940354ed751b8ab70fddb9c5c805cd0",
+      "fileSize": 13674
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29343.parquet.7z",
+      "generatedAt": "2026-12-22T18:58:38.856Z",
+      "sha512": "7d36144f4e821eb71c73aeddbbe6a4b776943d72c71ba8d50f02ee0c0378c06c8dd3923961f0226b76314715e23bb2655c4745c922b6232c498eeb6e15287f9e",
+      "fileSize": 32142
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29344.parquet.7z",
+      "generatedAt": "2026-12-22T18:57:42.168Z",
+      "sha512": "70bbdac2dc9c7c855a46486775c1cdb9517a5909f44686f43b4a8f55337342d1d2e0e0bdef663eae70bb6f53dbc9e120572d3f0237071f0821fa7a5cc8caf92f",
+      "fileSize": 88247
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29345.parquet.7z",
+      "generatedAt": "2026-12-22T18:57:43.481Z",
+      "sha512": "833a3fcfb3532ad0aeab57d15f230fe6e23c8b5a5f71c84257ef72215ecc94a075a5bd7ea68762ea8b38e7042209402dfa3eaf3352eb8ad1b80cabcb48a35279",
+      "fileSize": 84707
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29361.parquet.7z",
+      "generatedAt": "2026-12-22T18:57:21.575Z",
+      "sha512": "a4af51afcf87a3ec2b8b5f67d33b278b6b8bd71bd8e7e3ce2845751fdfc74800a8a470e8b2c5362f844d429d61a4de196d41b85ec16515d5fccb18ce0232d89e",
+      "fileSize": 144519
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29362.parquet.7z",
+      "generatedAt": "2026-12-22T18:58:49.090Z",
+      "sha512": "90c2912bb5162d887916751799cf9ed45f90959ac1371db0f64a9ef43090074ed4e2b4ba6e5e143ae7e12a3c1b5971072adf542a4d1b478db03301d0198620fd",
+      "fileSize": 16397
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29425.parquet.7z",
+      "generatedAt": "2026-12-22T18:57:55.434Z",
+      "sha512": "9649586eaacef4a4e0250243df83397a602fff6daa3274b357e506194548f265c3029a4e3026faf93f3ab8be614aa2f6fc596e1c242761f31a3fd36591ff23b7",
+      "fileSize": 68981
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29426.parquet.7z",
+      "generatedAt": "2026-12-22T18:58:20.918Z",
+      "sha512": "6bfbca82b6845b01fbdedaea16e4e6f601887105f292dfd71b148f68e96367f48eeef986c17e321cec2f92e2e72ad64f6a171036fa66e17ea1df3f35c90591ce",
+      "fileSize": 51606
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29427.parquet.7z",
+      "generatedAt": "2026-12-22T18:58:22.340Z",
+      "sha512": "aac221bf59074a0cd8fdd0b82253d98019c1557cd54c90e4da1b5d9a88edcd60590fe4df031041997ab6c420af48fc31ee78ec5ca7b80e41a0b5fd485471078c",
+      "fileSize": 48416
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27109.topojson.7z",
+      "generatedAt": "2026-12-22T18:59:37.934Z",
+      "sha512": "a8c38c8fc8d42732d067cac263c0ab665e67a803ea754378ab64e09803365d80511d7bf12ca4f9414d951c57a4b4a3be83f2580e126754a52368059f5fd19b49",
+      "fileSize": 1462
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27111.topojson.7z",
+      "generatedAt": "2026-12-22T18:59:39.262Z",
+      "sha512": "12dd89ff0625343d2a45f60cbb2533e8842a78e17ed8b70fa59f0a320ebc19114a6ad9344881f7f066a8ab37c618d7e42b16503384e5012a909911d33e21f548",
+      "fileSize": 1126
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27115.topojson.7z",
+      "generatedAt": "2026-12-22T18:55:56.325Z",
+      "sha512": "7b267e6e0b2eae5588a7bc3ff086dc3abf0d6ebe1b196ece023d13f9569ad9a8326705047bd8a1ccf870302bba35f1e5f9e0d65fcdec7e62a58117c089ae50da",
+      "fileSize": 46655
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27116.topojson.7z",
+      "generatedAt": "2026-12-22T18:55:49.450Z",
+      "sha512": "d339973db933978553c93ee1a63f01276aca3d87c26d7981b6c960fe3cff975c02a842e0968fbdc68d7988b490746add7bcbd3b33adafe2308dda1561df122f8",
+      "fileSize": 61485
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27118.topojson.7z",
+      "generatedAt": "2026-12-22T18:57:43.075Z",
+      "sha512": "c55658adc228f03e9ba96d7060065f2b97488fa16efe0044ef9a141bb7a0f3b48f329def64d25a0b06a2fba00bb2239f9e9225a74289863fcd42f168579096c8",
+      "fileSize": 9011
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27119.topojson.7z",
+      "generatedAt": "2026-12-22T18:59:43.809Z",
+      "sha512": "e8740023a4656ffd9bd2bd94e285b717d6a94c65e04801a7d81bc1d07f3867999c249b3d67f9d7d7121f60bd5083ab95423c2eb6e31e6782a24e03cce27c7096",
+      "fileSize": 1152
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27120.topojson.7z",
+      "generatedAt": "2026-12-22T18:55:35.340Z",
+      "sha512": "ea8471183564317e5ee2656780ec5a9f75c94fa10f4a001ddd2259a927a5c764bb652eb6c51ac98bb09a6da00cd1f6f11d7534b69aa4d03f1789bec8c215298f",
+      "fileSize": 72676
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27121.topojson.7z",
+      "generatedAt": "2026-12-22T18:55:40.653Z",
+      "sha512": "bbbfb35ec50e41bce742734e338096f7e9b4483d84e96e59251840b449b8d69dd1c67f59cac18daa08baab70c2bd414ef5be8d5948f1abc6c71e8b3dfa3d7844",
+      "fileSize": 64828
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27122.topojson.7z",
+      "generatedAt": "2026-12-22T18:55:59.403Z",
+      "sha512": "a7313ffc3d282aa4a581adc0aac8443d85387905890f7a77ffc5d0aa98bf628fb8f2cce8a1267e313701db0a15a05608fbe99288cf088361ca7edb820455d7ef",
+      "fileSize": 45210
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27125.topojson.7z",
+      "generatedAt": "2026-12-22T18:55:12.028Z",
+      "sha512": "fc22304d8777b09019313e2f403155bbb03206fd46f2539c4a530fd0a9cf1de4d5795063cfb3d748a9387d2ae08f349c795b3fb00224701c6f0b2387e6126a80",
+      "fileSize": 87784
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27126.topojson.7z",
+      "generatedAt": "2026-12-22T18:54:09.154Z",
+      "sha512": "6fc98766b1406debdfbef1168cffb9cac2c3c06827dbfef906422c7e5d587e140426524e28394b644fe6ab53e57dde204b09eb14c9fd67d6fb7be1329d894e97",
+      "fileSize": 215461
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27141.topojson.7z",
+      "generatedAt": "2026-12-22T18:55:03.184Z",
+      "sha512": "13e38fbcbdced0741e8210425af365b331bce1a48c0e87d9ede065906bda9f56a851309d4550f93c30b51f8d05f4b5d6fb44555c186e7227429c8692adf7efba",
+      "fileSize": 129033
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27146.topojson.7z",
+      "generatedAt": "2026-12-22T18:56:55.418Z",
+      "sha512": "002aaeae3d882280f5d7410f89318213dd57f986f3a9cfc752af99d2e437aaaf8f2e5e52ff014efb4fef9950a11d6c6b8b77434f00717f624793fdece01094e4",
+      "fileSize": 14563
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27212.topojson.7z",
+      "generatedAt": "2026-12-22T18:54:31.450Z",
+      "sha512": "a1091fb6a93a8784f4a84631a8ec0b9c8b679ada00fbed5975a339f5cce879ff1e76caf72e08c7775994983560fc5af8bf16159be367f93acb34206228f5c044",
+      "fileSize": 156157
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27217.topojson.7z",
+      "generatedAt": "2026-12-22T18:55:33.996Z",
+      "sha512": "a997374eaf07ffb97504b0e3fd05c0c08f940b5ab3d45aebb4cc6495e76f5b394125e3ed3e071eb0fa43ee657f99c3a065b1be360c63a545685e37eb379de861",
+      "fileSize": 69221
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27221.topojson.7z",
+      "generatedAt": "2026-12-22T18:56:23.481Z",
+      "sha512": "150b01db9405f502a4e3ee87aed3444ee334e28ede4d0f10ecf2b9398552cb6cb169560f308d036cd1b0ba70cd3974df0d52546d025ee610b30d1fbe4dccd7bb",
+      "fileSize": 25568
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27222.topojson.7z",
+      "generatedAt": "2026-12-22T18:57:24.293Z",
+      "sha512": "f3a22b07ff2f834baf7c6307f5efb9d8987041d91d12e89c79810daacee2ad756198ecbef97a8be8dcfa406f4c78c90da07fbed1c1d37aeb15c26dbe3ded67d6",
+      "fileSize": 8634
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27226.topojson.7z",
+      "generatedAt": "2026-12-22T18:55:38.996Z",
+      "sha512": "8372e0df13234da0c3a6e7a6c50155f09faef1d618fae3ee86d63f43ce9fb3e2f9b034d6f46e2ea486a5b693963c76de445b49d85756b621f7488fa4c14d646f",
+      "fileSize": 61445
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_27227.topojson.7z",
+      "generatedAt": "2026-12-22T18:57:16.981Z",
+      "sha512": "7a31a4f681715f6466114d2c8f57ac0be242317e1889f5672b9efc113be9e6fa686956c3a7f00c8ec9db28b78b3b45d1a7f5ac6416c6675d3ffd79af29b64913",
+      "fileSize": 14579
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29201.topojson.7z",
+      "generatedAt": "2026-12-22T18:57:36.903Z",
+      "sha512": "4d89417fc2b9aa63b908a62935fa0e1890b43ede7209a554cad5df3a3f15c6a951fc48a6cca7e5cfc747f8cde2b0830b3954c688a3accd285d612025491a3940",
+      "fileSize": 7372
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29203.topojson.7z",
+      "generatedAt": "2026-12-22T18:54:34.012Z",
+      "sha512": "4065e89e09a860619b9f7d98bef0db8687b704cef90f5b2289cb99ce9c6effe22c4a13fe5d157d76f09a691f7d4a17069c746d396d6f7f81c1d8c41c5c5e2909",
+      "fileSize": 140574
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29204.topojson.7z",
+      "generatedAt": "2026-12-22T18:58:37.043Z",
+      "sha512": "ce93b64c14a942210031e566373d80a9bb88a549a82f80c998a8c91e3313c7eed0e4927122fb6e8c8fac960874734cd732b1b72179627a6f4637760c04dc5e42",
+      "fileSize": 3418
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29343.topojson.7z",
+      "generatedAt": "2026-12-22T18:57:02.106Z",
+      "sha512": "f6513068a88b524d3aa626ac061c4d5d835bd4198ff7d8cea7ad952af8fba3ec565b026c401343c36aa9ec551a49612bcced6198f5d96d643a42dce978d3b732",
+      "fileSize": 12967
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29344.topojson.7z",
+      "generatedAt": "2026-12-22T18:56:14.231Z",
+      "sha512": "5a5b75fd60396c58c2d2348f90abaee58883c66103677a47c4108c1c4cd6cc62e3a82231616fcdf1c66407840ba034c882dd7da8946b646663fd02cc6b1ee3cb",
+      "fileSize": 33069
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29345.topojson.7z",
+      "generatedAt": "2026-12-22T18:56:06.481Z",
+      "sha512": "93e1d031d32be878b56e5bf8c5b4a4585adc731bfe70366e4e4c4ee69c17215060846ec49edd41f456744e3d3d9099e7f175f9871dea970934d21546f20e2162",
+      "fileSize": 33588
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29361.topojson.7z",
+      "generatedAt": "2026-12-22T18:55:33.200Z",
+      "sha512": "7aee63ca4b3e46d4b5ebedeec2ad048f941f12871ad3187e450636ec93bb06e10b02d77ee7be135445c4756dc8afedf5696c70714ac7d2eaa2d86620c4e42f1b",
+      "fileSize": 62509
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29362.topojson.7z",
+      "generatedAt": "2026-12-22T18:58:06.575Z",
+      "sha512": "595e76ac881b6a3102cdf3b82ffc24ddff7ecd7f2bb15739454c420807b97b91bb656e9313da681ac5f22b8cf581c5302cf97ce1133df937fdd20dcaf93e1660",
+      "fileSize": 4265
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29425.topojson.7z",
+      "generatedAt": "2026-12-22T18:56:11.403Z",
+      "sha512": "eeb6bc7ff7e0be958985a3ead2292b3beb70b8ca1f54cab0f9d381cc7df019641b0be5fc04331dd352378a63afe522816d74c70b9b6410127c9773711a5c439f",
+      "fileSize": 31087
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29426.topojson.7z",
+      "generatedAt": "2026-12-22T18:56:33.434Z",
+      "sha512": "edb5b6addacc36b7d4cbce755ddcf9404afa3139f60e907e4902b037586544b207448b6e6b3bad83f9d1e9d1efc8318e49db60ef6231ad47cd23a12b7677b3c2",
+      "fileSize": 18977
+    },
+    {
+      "fileName": "A31a_10_25_86_8606030001_10_29427.topojson.7z",
+      "generatedAt": "2026-12-22T18:56:26.153Z",
+      "sha512": "b8d5dbfaa1879c8a85414d408135060b17e00fdabe62b28fc245729ccee599dff0847fd76e42fd45a0d31d42231e60c054538a33828c20fd39c22f183007d058",
+      "fileSize": 22411
+    }
+  ]
+}

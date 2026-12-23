@@ -1,0 +1,209 @@
+{
+  "identity": {
+    "sha512": "9301bb2e6f4eae74010b64204d276b589cf3f14e0a8849dbbc5c65408578e516afe6667cbf8f5c068dae69db0a76df221363f15f17c6dc14e7180a2a0c7255b5",
+    "jsSafeName": "A31a_42_25_05_8202080090_10.geojson",
+    "originalGisFileName": "A31a-42-25_05_8202080090_10.geojson"
+  },
+  "originalGisFileName": "A31a-42-25_05_8202080090_10.geojson",
+  "zip": {
+    "zipName": "A31a-25_05_10_GEOJSON.zip",
+    "zipBaseName": "A31a-25_05_10_GEOJSON",
+    "zipInformation": {
+      "generatedAtJST": "2026-12-15_18:59:27",
+      "path": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\src\\ksj\\originalZips\\A31a-25_05_10_GEOJSON.zip",
+      "baseName": "A31a-25_05_10_GEOJSON",
+      "jsSafeName": "A31a_25_05_10_GEOJSON",
+      "crc32": 3894544791,
+      "entryIdentity": "sha512",
+      "entriesSummary": {
+        "totalFiles": 177,
+        "largestEntry": {
+          "name": "A31a-20-25_05_8202090150_10.geojson",
+          "mb": 27.746134757995605,
+          "sizeBytes": 29093931
+        },
+        "over100MB": false,
+        "over500MB": false,
+        "over1GB": false,
+        "largeEntries": [],
+        "encoding": {
+          "result": "complexed",
+          "type": [
+            "UTF-8",
+            "SHIFT_JIS"
+          ]
+        },
+        "zipHash_full": "f35f7bde21403976f1b8e15abff4406bfc1941cbc3773b904a69d31696af482329c9ec101742f4c68cbe5f46444c15d5f4b9d81f8d6793853f9ad5ab32a20bf4",
+        "zipHash_slice": "0624fd210976d52c97293d5f5cce30bdd05dd6e5d9d3e5dfe2d9ea82fa3ca040e739aceba0f8f9b442276e1a5579491d3e6d0ba6ccaf43b13b54cf756626f7b4"
+      },
+      "original": "A31a-25_05_10_GEOJSON",
+      "identifier": "A31a",
+      "year": 2025,
+      "regionCode": "05",
+      "regionName": "秋田県",
+      "suffix": "10",
+      "riverType": "洪水予報河川・水位周知河川",
+      "fileType": "GEOJSON",
+      "category": "A31a"
+    }
+  },
+  "source": {
+    "fileName": "A31a_42_25_05_8202080090_10.geojson",
+    "sha512": "9301bb2e6f4eae74010b64204d276b589cf3f14e0a8849dbbc5c65408578e516afe6667cbf8f5c068dae69db0a76df221363f15f17c6dc14e7180a2a0c7255b5",
+    "normalizedPath": "42_家屋倒壊等氾濫想定区域_河岸侵食/A31a-42-25_05_8202080090_10.geojson",
+    "parseResults": {
+      "type": "A31a",
+      "identifier": "A31a",
+      "year": 2025,
+      "regionCode": "05",
+      "childIdentifier": "42",
+      "assumed": "河岸浸食",
+      "riverCode": "8202080090",
+      "riverType": "洪水予報河川・水位周知河川",
+      "isMetadata": false
+    }
+  },
+  "generatedAt": "2026-12-16_14:09:47",
+  "examiner": {
+    "generatedAtJST": "2026-12-16_14:09:48",
+    "file": "geojson\\A31a_42_25_05_8202080090_10.geojson",
+    "sha512": "9301bb2e6f4eae74010b64204d276b589cf3f14e0a8849dbbc5c65408578e516afe6667cbf8f5c068dae69db0a76df221363f15f17c6dc14e7180a2a0c7255b5",
+    "ext": ".geojson",
+    "sizeBytes": 44103,
+    "over100Mb": false,
+    "crc32": 3924625744,
+    "sha256": "d0cdcdcebcf344124c898a4a94e511c2eb2860e63320501a73603a6ebd6bc6f0",
+    "encoding": "UTF-8",
+    "contentErrors": [],
+    "geometricErrors": []
+  },
+  "validator": {
+    "base": "A31a_42_25_05_8202080090_10",
+    "sourceSha512": "9301bb2e6f4eae74010b64204d276b589cf3f14e0a8849dbbc5c65408578e516afe6667cbf8f5c068dae69db0a76df221363f15f17c6dc14e7180a2a0c7255b5",
+    "generatedAtJST": "2026-12-16_15:08:53",
+    "resultFilename": "A31a_42_25_05_8202080090_10_validation.json",
+    "filenameChecks": {
+      "original": "A31a_42_25_05_8202080090_10.geojson",
+      "safe": "A31a_42_25_05_8202080090_10",
+      "mojibakeDetected": true,
+      "mojibakeReason": "Filename contained mojibake; repaired via mojibakeAvoider"
+    },
+    "products": {
+      "full": {
+        "geojson": null,
+        "topojson": null,
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      },
+      "attrSlimmed": {
+        "geojson": null,
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      },
+      "geoSlimmed": {
+        "geojson": null,
+        "topojson": {
+          "slim": null
+        },
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      }
+    },
+    "counts": {
+      "generatedFiles": 0,
+      "validatedFiles": 0,
+      "skippedFiles": []
+    },
+    "geojson": {
+      "format": "geojson",
+      "base": "A31a_42_25_05_8202080090_10",
+      "full": {
+        "sizeMB": "0.04",
+        "path": "E:/MyWorkspaces/pnpmManagedWS/TopoProject/Workspace/build/artifacts/ksj/temporary/valSrcDat/A31a_42_25_05_8202080090_10.geojson"
+      },
+      "attrSlimmed": null,
+      "geoSlimmed": null
+    },
+    "topojson": null,
+    "pmtiles": {
+      "format": "pmtiles",
+      "base": "A31a_42_25_05_8202080090_10",
+      "full": null,
+      "attrSlimmed": null,
+      "geoSlimmed": null
+    },
+    "gpkg": {
+      "format": "gpkg",
+      "base": "A31a_42_25_05_8202080090_10",
+      "full": null,
+      "geoSlimmed": null
+    },
+    "parquet": {
+      "format": "parquet",
+      "base": "A31a_42_25_05_8202080090_10",
+      "full": null,
+      "geoSlimmed": null
+    },
+    "warnings": [],
+    "zipInfoEntry": {
+      "originalGisFileName": "A31a-42-25_05_8202080090_10.geojson",
+      "sha512": "9301bb2e6f4eae74010b64204d276b589cf3f14e0a8849dbbc5c65408578e516afe6667cbf8f5c068dae69db0a76df221363f15f17c6dc14e7180a2a0c7255b5",
+      "sha512_full": "9301bb2e6f4eae74010b64204d276b589cf3f14e0a8849dbbc5c65408578e516afe6667cbf8f5c068dae69db0a76df221363f15f17c6dc14e7180a2a0c7255b5",
+      "entrySizeBytes": 44103,
+      "mb": 0.042059898376464844,
+      "over100": false,
+      "files": [
+        {
+          "normalizedPath": "42_家屋倒壊等氾濫想定区域_河岸侵食/A31a-42-25_05_8202080090_10.geojson",
+          "fileName": "A31a-42-25_05_8202080090_10.geojson",
+          "baseName": "A31a-42-25_05_8202080090_10",
+          "ext": ".geojson",
+          "jsSafeBaseName": "A31a_42_25_05_8202080090_10",
+          "jsSafeName": "A31a_42_25_05_8202080090_10_geojson",
+          "sha512_slice": "1dbfc5487786677ed6c876823c2de24be02a9fb61f4787cfd2f6510bd4f232a673a5ad375929e991ea1581e26b3f6683986e8e83b11647550300fb9c24ec764c",
+          "encoding": "UTF-8",
+          "parseResults": {
+            "type": "A31a",
+            "identifier": "A31a",
+            "year": 2025,
+            "regionCode": "05",
+            "childIdentifier": "42",
+            "assumed": "河岸浸食",
+            "riverCode": "8202080090",
+            "riverType": "洪水予報河川・水位周知河川",
+            "isMetadata": false
+          }
+        }
+      ]
+    }
+  },
+  "products": [
+    {
+      "fileName": "A31a_42_25_05_8202080090_10_05209.pmtiles",
+      "generatedAt": "2026-12-16T06:04:40.000Z",
+      "sha512": "ee4d9a2b6fe68f0b463d587a09cc83e8efecf1206328926d977a62044aae455e15575038bac5d370307227accaf67b9eeffe901aae83df061c82f28b9a6521ab",
+      "fileSize": 33187
+    },
+    {
+      "fileName": "A31a_42_25_05_8202080090_10_05209.gpkg.7z",
+      "generatedAt": "2026-12-16T06:11:47.708Z",
+      "sha512": "b561c65a7b03b10ed0ab70964b9e024520a6a32d9f7fda650d9082dd774e8306626881eed571dac85412be90aa1c18659dbe24f14739dc3a37c2813822aad2ee",
+      "fileSize": 20574
+    },
+    {
+      "fileName": "A31a_42_25_05_8202080090_10_05209.parquet.7z",
+      "generatedAt": "2026-12-16T06:12:01.958Z",
+      "sha512": "19310d2e68f13d27a9954a9b72ade90bffb501d941bfb55260ead809355f1c33e0d846786d6925bd10f74b4821514317faf060f1dcb87faa1cc9af4f9e5a3c55",
+      "fileSize": 27213
+    },
+    {
+      "fileName": "A31a_42_25_05_8202080090_10_05209.topojson.7z",
+      "generatedAt": "2026-12-16T06:12:16.567Z",
+      "sha512": "ec78b09ce3082633ccbe4a0e526d29ec89280e419f76e70d1aba02f7476c9f7ce8594121ae299da5f1991ead65b500849e8cce784f3ea734630f85a95d80e727",
+      "fileSize": 5414
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "identity": {
+    "sha512": "bc254c975bb219caecb4eb482050b4abeada3e4ed0f1a1da7f7a7c25c1f73b1cc840984b3ecddadb4db64bcca1623dd9c4400452d89ba2fdcdccc35a332ecb79",
+    "jsSafeName": "A31a_10_25_15_8404030052_20.geojson",
+    "originalGisFileName": "A31a-10-25_15_8404030052_20.geojson"
+  },
+  "originalGisFileName": "A31a-10-25_15_8404030052_20.geojson",
+  "zip": {
+    "zipName": "A31a-25_15_20_GEOJSON.zip",
+    "zipBaseName": "A31a-25_15_20_GEOJSON",
+    "zipInformation": {
+      "generatedAtJST": "2026-12-17_04:29:01",
+      "path": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\src\\ksj\\originalZips\\A31a-25_15_20_GEOJSON.zip",
+      "baseName": "A31a-25_15_20_GEOJSON",
+      "jsSafeName": "A31a_25_15_20_GEOJSON",
+      "crc32": 301164934,
+      "entryIdentity": "sha512",
+      "entriesSummary": {
+        "totalFiles": 784,
+        "largestEntry": {
+          "name": "A31a-20-25_15_1500380001_20.geojson",
+          "mb": 113.93129444122314,
+          "sizeBytes": 119465621
+        },
+        "over100MB": true,
+        "over500MB": false,
+        "over1GB": false,
+        "largeEntries": [
+          {
+            "name": "A31a-20-25_15_1500380001_20.geojson",
+            "mb": 113.93129444122314
+          }
+        ],
+        "encoding": {
+          "result": "complexed",
+          "type": [
+            "UTF-8",
+            "SHIFT_JIS"
+          ]
+        },
+        "zipHash_full": "85dcefe15df1019dbb7e20fb147c089e66ca924e8a6c3045686a8fa39f514541ba92a0553fabf34d91f24870e5b1ee5785bfd13cf821e3cc5e8b9fa9bfd73450",
+        "zipHash_slice": "beb880a90f02d9dfca153c51cc7112579e90bad6a8e96bd706e8c1af361b1f8f43fb2f30787200fda2604068e77f6d64bde7a308ea2d9903193aea531f99511b"
+      },
+      "original": "A31a-25_15_20_GEOJSON",
+      "identifier": "A31a",
+      "year": 2025,
+      "regionCode": "15",
+      "regionName": "新潟県",
+      "suffix": "20",
+      "riverType": "その他の河川",
+      "fileType": "GEOJSON",
+      "category": "A31a"
+    }
+  },
+  "source": {
+    "fileName": "A31a_10_25_15_8404030052_20.geojson",
+    "sha512": "bc254c975bb219caecb4eb482050b4abeada3e4ed0f1a1da7f7a7c25c1f73b1cc840984b3ecddadb4db64bcca1623dd9c4400452d89ba2fdcdccc35a332ecb79",
+    "normalizedPath": "10_計画規模/A31a-10-25_15_8404030052_20.geojson",
+    "parseResults": {
+      "type": "A31a",
+      "identifier": "A31a",
+      "year": 2025,
+      "regionCode": "15",
+      "childIdentifier": "10",
+      "assumed": "計画規模",
+      "riverCode": "8404030052",
+      "riverType": "その他の河川",
+      "isMetadata": false
+    }
+  },
+  "generatedAt": "2026-12-17_12:37:50",
+  "examiner": {
+    "generatedAtJST": "2026-12-17_12:39:11",
+    "file": "geojson\\A31a_10_25_15_8404030052_20.geojson",
+    "sha512": "bc254c975bb219caecb4eb482050b4abeada3e4ed0f1a1da7f7a7c25c1f73b1cc840984b3ecddadb4db64bcca1623dd9c4400452d89ba2fdcdccc35a332ecb79",
+    "ext": ".geojson",
+    "sizeBytes": 477122,
+    "over100Mb": false,
+    "crc32": 1497281492,
+    "sha256": "30c7f91fd5d45073f2da0c87ae487a7b853682a85dc06d095bfc05f72e92ec47",
+    "encoding": "UTF-8",
+    "contentErrors": [],
+    "geometricErrors": []
+  },
+  "validator": {
+    "base": "A31a_10_25_15_8404030052_20",
+    "sourceSha512": "bc254c975bb219caecb4eb482050b4abeada3e4ed0f1a1da7f7a7c25c1f73b1cc840984b3ecddadb4db64bcca1623dd9c4400452d89ba2fdcdccc35a332ecb79",
+    "generatedAtJST": "2026-12-17_16:24:06",
+    "resultFilename": "A31a_10_25_15_8404030052_20_validation.json",
+    "filenameChecks": {
+      "original": "A31a_10_25_15_8404030052_20.geojson",
+      "safe": "A31a_10_25_15_8404030052_20",
+      "mojibakeDetected": true,
+      "mojibakeReason": "Filename contained mojibake; repaired via mojibakeAvoider"
+    },
+    "products": {
+      "full": {
+        "geojson": null,
+        "topojson": null,
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      },
+      "attrSlimmed": {
+        "geojson": null,
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      },
+      "geoSlimmed": {
+        "geojson": null,
+        "topojson": {
+          "slim": null
+        },
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      }
+    },
+    "counts": {
+      "generatedFiles": 0,
+      "validatedFiles": 0,
+      "skippedFiles": []
+    },
+    "geojson": {
+      "format": "geojson",
+      "base": "A31a_10_25_15_8404030052_20",
+      "full": {
+        "sizeMB": "0.46",
+        "path": "E:/MyWorkspaces/pnpmManagedWS/TopoProject/Workspace/build/artifacts/ksj/temporary/valSrcDat/A31a_10_25_15_8404030052_20.geojson"
+      },
+      "attrSlimmed": null,
+      "geoSlimmed": null
+    },
+    "topojson": null,
+    "pmtiles": {
+      "format": "pmtiles",
+      "base": "A31a_10_25_15_8404030052_20",
+      "full": null,
+      "attrSlimmed": null,
+      "geoSlimmed": null
+    },
+    "gpkg": {
+      "format": "gpkg",
+      "base": "A31a_10_25_15_8404030052_20",
+      "full": null,
+      "geoSlimmed": null
+    },
+    "parquet": {
+      "format": "parquet",
+      "base": "A31a_10_25_15_8404030052_20",
+      "full": null,
+      "geoSlimmed": null
+    },
+    "warnings": [],
+    "zipInfoEntry": {
+      "originalGisFileName": "A31a-10-25_15_8404030052_20.geojson",
+      "sha512": "bc254c975bb219caecb4eb482050b4abeada3e4ed0f1a1da7f7a7c25c1f73b1cc840984b3ecddadb4db64bcca1623dd9c4400452d89ba2fdcdccc35a332ecb79",
+      "sha512_full": "bc254c975bb219caecb4eb482050b4abeada3e4ed0f1a1da7f7a7c25c1f73b1cc840984b3ecddadb4db64bcca1623dd9c4400452d89ba2fdcdccc35a332ecb79",
+      "entrySizeBytes": 477122,
+      "mb": 0.4550189971923828,
+      "over100": false,
+      "files": [
+        {
+          "normalizedPath": "10_計画規模/A31a-10-25_15_8404030052_20.geojson",
+          "fileName": "A31a-10-25_15_8404030052_20.geojson",
+          "baseName": "A31a-10-25_15_8404030052_20",
+          "ext": ".geojson",
+          "jsSafeBaseName": "A31a_10_25_15_8404030052_20",
+          "jsSafeName": "A31a_10_25_15_8404030052_20_geojson",
+          "sha512_slice": "cb73c038a446814f0de8f5e16e15dbd571a869477e553fea168d8aafed56ef96504716208130ab2fc4e96500775926123c9724de5d22120462c968c27f97019b",
+          "encoding": "UTF-8",
+          "parseResults": {
+            "type": "A31a",
+            "identifier": "A31a",
+            "year": 2025,
+            "regionCode": "15",
+            "childIdentifier": "10",
+            "assumed": "計画規模",
+            "riverCode": "8404030052",
+            "riverType": "その他の河川",
+            "isMetadata": false
+          }
+        }
+      ]
+    }
+  },
+  "products": [
+    {
+      "fileName": "A31a_10_25_15_8404030052_20_15204.pmtiles",
+      "generatedAt": "2026-12-17T03:55:39.000Z",
+      "sha512": "0edacc70f55ffaef388b97c219117a1928b047ff1d51ba17434abdb51c90cb16c0a9e13cd7f52c662ab9f8ba5f8ca017e84c160a987fc6b5aca3031e030f96eb",
+      "fileSize": 71450
+    },
+    {
+      "fileName": "A31a_10_25_15_8404030052_20_15204.gpkg.7z",
+      "generatedAt": "2026-12-17T07:30:39.170Z",
+      "sha512": "1fda53a1240476a50fc11074786a6f81c5780884568a19b2bf7bf18bfcc62ae754806c11dc4c0f5933ddec484a2cdb6dc7b1492fd2caf3e8ad17ff23b5ce55a4",
+      "fileSize": 72801
+    },
+    {
+      "fileName": "A31a_10_25_15_8404030052_20_15204.parquet.7z",
+      "generatedAt": "2026-12-17T07:33:29.701Z",
+      "sha512": "dcdb8b63e5d385bc95a41e5067b718e49d63aa085ddcd62da62a04b8e72f994db56528c671083b71127a633530ac4fef61c47cc8d57eeedd04a8ead8400dd7b2",
+      "fileSize": 67534
+    },
+    {
+      "fileName": "A31a_10_25_15_8404030052_20_15204.topojson.7z",
+      "generatedAt": "2026-12-17T07:30:20.888Z",
+      "sha512": "445d3b0f2d504cfc30014c1b7ea571327692461d7aeaf3edc8b10a7974f9517dacd55b074e9fc54de3624ac89626cbec28c78d97ccfa3ce77e0ded7236e64a2a",
+      "fileSize": 20706
+    }
+  ]
+}
